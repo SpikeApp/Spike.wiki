@@ -6,13 +6,13 @@ The potential of the IFTTT system is exciting, and users can create their own re
 
 * To get started using IFTTT and Spike, you need to first create an account on the [IFTTT site](https://ifttt.com/join). (The account is free.)
 
-* After you have an account, you need to find your Maker key. This is shown on the [Maker Channel](https://ifttt.com/maker_webhooks) page when you are logged in. If this is the first time you use the Maker Channel, you will need to click the "Connect" button, click the "Settings" button on the top right corner and copy your unique key.
+* After you have an account, you need to find your Maker key. This is shown on the [Maker Channel](https://ifttt.com/maker_webhooks) page when you are logged in. If this is the first time you use the Maker Channel, you will need to click the "Connect" button then click the "Settings" button on the top right corner and copy your unique key.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/01.jpg]]
 [[https://spike-app.com/wiki/images/integration/IFTTT/02.jpg]]
 [[https://spike-app.com/wiki/images/integration/IFTTT/03.jpg]]
 
-* After you get your Maker key you will need to copy insert it in Spike by navigating to settings -> integration -> IFTTT. Have in mind that Spike can trigger events in several IFTTT accounts at a time. This can be useful if you want to trigger events on caregivers accounts. If you want Spike to trigger several IFTTT accounts at the same time, just insert as many Maker keys as you want separated by commas (,). Don't forget to also enable IFTTT in that same screen.
+* After you get your Maker key you will need to insert it in Spike by navigating to settings -> integration -> IFTTT. Have in mind that Spike can trigger events in several IFTTT accounts at a time. This can be useful if you want to trigger events on caregivers accounts. If you want Spike to trigger several IFTTT accounts at the same time, just insert as many Maker keys as you wish separated by commas (,). Don't forget to also enable IFTTT at the top screen.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/04.jpg]]
 
@@ -21,7 +21,7 @@ After you have added your Maker key(s) to Spike, you can create a recipe. As not
 
 * Log in to IFTTT.
 * Choose to “Create a Recipe” by going to [My Recipes / Create a Recipe](https://ifttt.com/myrecipes/personal/new).
-* First you have to identify the THIS part of the “if this, then that” statement. Click the large blue underlined THIS to start the process.
+* First you have to identify the THIS part of the “if this, then that” statement. Click the large blue THIS to start the process.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/05.jpg]]
 
@@ -34,11 +34,12 @@ After you have added your Maker key(s) to Spike, you can create a recipe. As not
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/07.jpg]]
 
-* Enter the name of the “event” you are using from available Spike events and click the "Create trigger" button. (You can review all of the possible Nightscout events below. For this example, enter spike-bgreading — this event will send an alert for every new readings that comes from the transmitter.)
+* Enter the name of the “event” you are using from available Spike events and click the "Create trigger" button. (You can review all of the possible Spike events below. For this example, enter spike-bgreading - this event will send an alert for every new readings that comes from the transmitter.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/08.jpg]]
 
-* Click the large blue "that" to set up the second half of the recipe.
+* Click the "Create trigger" button.
+* Now click the large blue "that" to set up the second half of the recipe.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/09.jpg]]
 
@@ -48,7 +49,7 @@ You can now choose from any available action channel. (Note: You may have to do 
 
 * If you have not connected the channel before, you may need to take steps to “connect” the selected channel. You will need to follow any necessary steps to connect the channel before you can complete the recipe. (Connecting the notifications channel will include downloading the IFTTT app, if you have not already done so.)
 
-* Click the action (the box) shown. (In this example, the action is “Send a notification.”)
+* Click the action (the box) shown. (In this example, the action is “Send a rich notification.”)
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/11.jpg]]
 
@@ -80,22 +81,22 @@ You can now choose from any available action channel. (Note: You may have to do 
 ## Fine-tuning Your IFTTT Recipes
 The following “events” are available for Spike/IFTTT. You can create recipes specifically for any of these events. Just be aware that some of the event categories overlap. (If you receive multiple notifications when something happens, you likely need to look closely at what events you have chosen.)
 
-* Glucose Thresholds: Enabling this option in Spike's settings will trigger the spike-highbgreading and spike-lowbgreading event every time you receive a reading from your transmitter that is higher or lower than the threshold you've defined.
+* **Glucose Thresholds:** Enabling this option in Spike's settings will trigger the spike-highbgreading and spike-lowbgreading event every time you receive a reading from your transmitter that is higher or lower than the threshold you've defined.
     * Value 1: Glucose value.
     * Value 2: Slope arrow.
     * Value 3: Delta.
 
-* All Glucose Readings: Enabling this option in Spike's settings will trigger the spike-bgreading event every time you receive a reading from your transmitter.
+* **All Glucose Readings:** Enabling this option in Spike's settings will trigger the spike-bgreading event every time you receive a new reading from your transmitter.
     * Value 1: Glucose value.
     * Value 2: Slope arrow.
     * Value 3: Delta.
 
-* Internal HTTP Server Errors: Enabling this option in Spike's settings will trigger the spike-server-error event every time the internal HTTP server goes offline.ent
+* **Internal HTTP Server Errors:** Enabling this option in Spike's settings will trigger the spike-server-error event every time the internal HTTP server goes offline.
     * Value 1: Title of the alert.
     * Value 2: Error message.
     * Value 3: N/A.
 
-* Glucose Alarms: Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-urgent-high-triggered, spike-urgent-high-snoozed, spike-high-triggered, spike-high-snoozed, spike-low-triggered, spike-low-snoozed, spike-urgent-low-triggered, and spike-urgent-low-snoozed every time a glucose alarm fires or is snoozed.
+* **Glucose Alarms:** Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-urgent-high-triggered, spike-urgent-high-snoozed, spike-high-triggered, spike-high-snoozed, spike-low-triggered, spike-low-snoozed, spike-urgent-low-triggered, and spike-urgent-low-snoozed every time a glucose alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
@@ -107,7 +108,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Snooze time in minutes.
     * Value 3: N/A.
 
-* Calibration Alarm: Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-calibration-triggered and spike-calibration-snoozed every time a calibration alarm fires or is snoozed.
+* **Calibration Alarm:** Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-calibration-triggered and spike-calibration-snoozed every time a calibration alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
@@ -119,7 +120,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Snooze time in minutes.
     * Value 3: N/A.
 
-* Missed Readings Alarm: Enabling these options in Spike's settings will trigger the corresponding missed readings events: spike-missed-readings-triggered and spike-missed-readings-snoozed every time a missed readings alarm fires or is snoozed.
+* **Missed Readings Alarm:** Enabling these options in Spike's settings will trigger the corresponding missed readings events: spike-missed-readings-triggered and spike-missed-readings-snoozed every time a missed readings alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
@@ -131,7 +132,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Snooze time in minutes.
     * Value 3: N/A.
 
-* Phone Muted Alarm: Enabling these options in Spike's settings will trigger the corresponding phone muted events: spike-phone-muted-triggered and spike-phone-muted-snoozed every time a phone muted alarm fires or is snoozed.
+* **Phone Muted Alarm:** Enabling these options in Spike's settings will trigger the corresponding phone muted events: spike-phone-muted-triggered and spike-phone-muted-snoozed every time a phone muted alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
@@ -143,7 +144,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Snooze time in minutes.
     * Value 3: N/A.
 
-* Transmitter Low Battery Alarm: Enabling these options in Spike's settings will trigger the corresponding transmitter low battery events: spike-transmitter-low-battery-triggered and spike-transmitter-low-battery-snoozed every time a transmitter low battery alarm fires or is snoozed.
+* **Transmitter Low Battery Alarm:** Enabling these options in Spike's settings will trigger the corresponding transmitter low battery events: spike-transmitter-low-battery-triggered and spike-transmitter-low-battery-snoozed every time a transmitter low battery alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
