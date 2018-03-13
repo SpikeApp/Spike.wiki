@@ -160,3 +160,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
 One important thing to understand about IFTTT is that recipes you create are specific to your IFTTT account. You can’t, for example, create a recipe to send a notification to a different caregiver’s phone. That caregiver would have to also have an IFTTT account, a maker key, and individual recipes, and that caregiver’s maker key would need to be added to Spike's IFTTT settings (comma separated).
 
 Please be sure and test your recipes. You may notice that there might be a delay with notifications and SMS messages (or other IFTTT actions) in response to Spike events. 
+
+## Acknowledgements
+
+Special thanks to Nightscout. Parts of this guide are based on their guide.
