@@ -1,0 +1,265 @@
+## 1.1.4
+* FEATURE: IFTTT support! Want Spike to make a phone call or send an SMS to a caregiver when your blood sugar is too low? Maybe you want to change the colors of your light bulbs at home when your blood sugar reaches a certain value? What about having your child's Spike send you a notification to your phone when he/she is too far away from the phone when at school and Spike is missing readings? Or maybe notify your caregivers when you snooze an alarm so they know you're ok? The possibilities are exciting and vast. IFTTT follows the "if this then that" model and it's up to your imagination to create IFTTT recipes for Spike that fit your needs. Be sure to go to settings -> integration -> IFTTT to activate this feature and read the instructions. Don't forget to share your favorite Spike IFTTT recipes on our Facebook support group!
+
+* FEATURE: Dynamic timeline for the main chart as requested by many users! You will now be able to have a better sense of your glucose trend throughout the day. 
+
+* FEATURE: 2H sensor warm-up countdown now available in the sensor screen (menu -> sensor).
+
+* FEATURE: Mmol/L users now have a new option in settings -> share that will allow them to have their latest glucose value on the app badge without being rounded to the nearest integer. With this option on, a value of 4.8 will be displayed as 48, 5.3 as 53 and so on.
+
+* FEATURE: Added German language to the speech feature (spoken readings). Thank you to Joern Windler for the translations! Complete German UI is coming soon.
+
+* FEATURE: When in follower mode, added ability to input the master's nightscout API secret in case the site is protected by AUTH_DEFAULT_ROLES and Spike cannot fetch data. Setting the master's API secret will make Spike bypass the AUTH_DEFAULT_ROLES restriction. This new setting is available in settings -> general -> data collection.
+ENHANCEMENT: Spike will now automatically kickstart a new method from 1AM to 8AM to try to avoid being kicked out of memory as that seems to be the time schedule were iOS is most aggressive. Users are advised to leave their devices charging at night.
+
+* ENHANCEMENT: Also added a new method to the advanced settings to avoid Spike being kicked out of memory for those few selected users with low memory devices and extremely aggressive iOS versions. Go to settings -> advanced and read instructions for "alternative method #2".
+
+* ENHANCEMENT: Now you can extend the pre-snooze time of alarms without having to first cancel the existing snooze. You can see these changes in the Snoozer popup, accessible through the upper right "three dots" menu.
+
+* ENHANCEMENT: Improvements on how Spike's main chart handles unconventional data coming from the transmitter.
+
+* ENHANCEMENT: More safeguards in Spike's internal server in case the user is using an app that sends requests that are outside of Nightscout's API norms.
+
+* ENHANCEMENT: Improved text in glucose alarm's lock screen notifications.
+
+* ENHANCEMENT: Added Katie DiSimone's repo to Loop offline instructions.
+
+* ENHANCEMENT: Better handling of delta values in the main chart when in follower mode. Should be more precise now.
+
+* ENHANCEMENT: Made some improvements to the app inactive alert.
+
+* FIX: When in eastern timezones (ex: Russia, Asia, etc.), Spike follower was not able to download new readings after the initial fetch. This has been fixed and Spike follower should now be compatible with all timezones.
+
+* FIX: Calibrations made in Spike should now appear correctly in Nightscout's chart for mmol/L users in all timezones.
+
+* FIX: Several fixes for the in-app popup system, especially related to the calibration popup.
+
+* FIX: Speech (spoken readings) now respect the device's mute status as long as "override mute" is off in Spike. Thanks to Johan Degraeve for the fix!
+
+* FIX: Several overall fixes and improvements to make Spike more stable.
+
+## 1.1.3
+
+* FEATURE: Spike will now play an alarm sound, vibrate and send a notification to the lock screen in case iOS closes the internal HTTP server if the user's device is low on memory. This servers as a safeguard, especially for offline loopers.
+
+* FIX: Fixed a nasty bug introduced in version 1.1.1 that sometimes prevented the calibration on demand popup to appear and the user needed to restart Spike to make it work again... Sorry about that! :( This is the reason that granted this unexpected Spike update.
+
+* FIX: The "http://" part was missing from Spike's URL in Nightguard instructions. Added it to this update to avoid user confusion.
+
+* FIX: Other small fixes and improvements...
+
+* ENHANCEMENT: Added more endpoints to Spike's internal HTTP server to make it compatible with a wider range of Nightscout apps/services.
+
+* ENHANCEMENT: When the Alarm Snoozer popup appears, it will not automatically switch to the chart screen if the user is somewhere else inside the app. It's not very useful and can be quite disruptive if the user is tweaking some settings in Spike and didn't have the chance to save them before Spike switches screens. The user can now snooze an alarm from anywhere inside Spike.
+
+## 1.1.2
+
+* ENHANCEMENT: Added mmol/L support for Nightguard offline. Normally I wouldn't release an update just for this but I know a lot of users want it so here it is! Also fixed the Nightguard chart's max/min values always displaying in mmol/L for mg/dL users. If you had previously tried to setup Spike and Nightscout in mmol/L before, be sure to close and reopen the Nightguard app on your iPhone and force touch Nightguard's Apple Watch app and click refresh after you install this update.
+
+* ENHANCEMENT: Several optimisations in Spike's internal server to serve data to third party apps/services faster.
+
+## 1.1.1
+
+* FEATURE: Pre-snooze or unsnooze alarms. Going to a meeting, the movies, a social event? Don't want Spike to bother you with alarms? You can now pre-snooze your alarms by going to the three dots menu on the upper right corner of the home screen and clicking the Snoozer button. Left the event earlier than expected? You can unsnooze your alarms by clicking the same button. A lot of code was ported from iOSxDripReader and adapted to Spike so a big thanks to Johan Degraeve for this!  
+
+* FEATURE: Spike to Spike follower mode, no Nightscout or internet required. As long as the Spike master is on the same network as Spike follower, you can follow the master by connecting directly to it. Go to settings -> integration, internal HTTP server and follow the on-screen instruction.
+
+* FEATURE: Full offline Pebble watch support! You can now connect your Pebble watch directly to Spike and have updated glucose values completely offline. Go to settings -> integration -> internal HTTP server and follow the on-screen instructions.
+
+* FEATURE: Full offline Garmin watch support! You can now connect your Garmin watch directly to Spike and have updated glucose values completely offline. Go to settings -> integration -> internal HTTP server and follow the on-screen instructions.
+
+* FEATURE: Full offline Nightguard support (and many other Nightscout apps)! By using the Nightguard app you can have a scrollable chart on your Apple Watch without an Internet connection or Nightscout site. Go to settings -> integration -> internal HTTP server and follow the on-screen instructions.
+
+* FIX: When in follower mode, Spike will now correctly show glucose values in full screen.
+
+* FIX: When in follower mode, Spike will now only consider glucose values fetched from Nightscout. Calibrations and any other treatment will not be fetched. This was causing false "LOW" values in the follower's chart when the master inserted calibrations and also triggering low glucose alarms.
+
+* FIX: Slope arrow should now display correctly in follower mode!
+
+* FIX: The authorize calendar access button in settings -> watch was not showing. Sorry about that!
+
+* FIX: Notification ID for Transmitter PL when a dead or expired sensor is detected is now fixed. (Johan Degraeve)
+
+* FIX: Attempt to fix a small bug that sometimes can show the chart in the future.
+
+* FIX: 3DTouch menu shortcuts were not working correctly. All is fixed in this update.
+
+* FIX: Snoozing a calibration from the Calibration Popup or lock screen notification now works as expected.
+
+* FIX: First time an alarm fires, it now respects the mute status. (Johan Degraeve)
+
+* FIX: Several general fixes and code improvements to keep Spike more stable.
+
+* ENHANCEMENT: Some master apps send values to Nightscout with a bigger delay than expected. If that happens, Spike follower will retry fetching the next batch of data in 30 seconds to avoid outdated data being shown in the chart and today widget. This should also fix an issue where Spike follower was not updating values after large gaps of data in the master's Nightscout site.
+
+* ENHANCEMENT: When in follower mode, the user can now switch Nightscout sites on demand without needing to restart Spike.
+
+* ENHANCEMENT: User can now select a time offset (in minutes) when in Follower mode. If you're seeing glucose values always in the past or in the future due to being in different time zones, you can go to settings -> general -> collection mode and set a time offset to apply to all glucose values in the chart.
+
+* ENHANCEMENT: Don't fire the inactive alert if user hasn't started a sensor and inserted the initial 2 calibrations. 
+
+* ENHANCEMENT: Don't try to avoid suspension if Spike is in the foreground. This should save some of battery.
+
+* ENHANCEMENT: Initial calibrations popup now stays active for 4 minutes instead of the previous 2 minutes.
+
+* ENHANCEMENT: Improved handling of initial calibration popup when invoked from the lock screen notification.
+
+* ENHANCEMENT: Added Spike's internal server supported endpoints in settings -> integration -> internal HTTP server so developers can integrate their apps with Spike.
+
+* ENHANCEMENT: For people that might be experiencing missed readings, I've added recommendations to the help screen (main menu -> help).
+
+* NOTE: Loop Offline feature has been renamed. It's still available in settings -> integration but it's now called Internal HTTP Server. Spike can now be accessed by many other apps and services because it mimics a Dexcom Share, xDrip and Nightscout server so a rename was granted. Existing Spike users that are looping offline don't need to make any change after this update. Everything will still work out-of-the-box.
+
+## 1.1.0
+
+* FEATURE: Nightscout follower mode! Now you can use Spike as master or as follower. To activate follower mode go to settings -> general -> data collection, switch to follower and input the Nightscout URL you want to follow. Done! Followers will have all Spike features like Apple Watch complication, Today Widget, Alarms, 24H Glucose Distribution, Offline Looping, etc. You can switch back and forth from master to follower mode and vice versa. A follower can even act as a proxy by getting data from a Nightscout URL and sharing it to another Nightscout URL or Dexcom Share. (Follower mode for Dexcom Share is coming soon!)
+
+* FEATURE: Lock screen glucose notifications now with intervals. Set your desired interval in settings -> share. Default value is 3 (every 15 minutes).
+
+* FEATURE: See number of calibrations and time of last calibration in the Sensor Screen. User can also delete last calibration or all calibrations (use wisely!).
+
+* FEATURE: User can now select colors for the pie chart independently from the main chart. All current users that have custom colors for the pie chart, after upgrading to this release, will have the pie chart colors reset to defaults. Go to settings -> chart to change the colors to your liking.
+
+* FEATURE: Alert of malfunctioning or expired sensors when using Transmiter PL. (Code ported from iOSxDripReader)
+
+* ENHANCEMENT: New gap fix for the Apple Watch complication. If you experience gaps in your Apple Watch between readings, be sure to go to settings -> watch and apply the "Gap Fix" option. When this option is enabled, Spike will always create a 10 minute calendar event with your latest glucose value. This seems to fix the issue. As soon as a new reading comes from your transmitter, Spike will edit the previous calendar event and set it to 5 minutes before adding the new 10 minute calendar event. This will avoid event overlaps. (Thank you to Kamil Armacki for beta testing the fix)
+
+* ENHANCEMENT: The transmitter screen will now auto-refresh every 5 seconds when scanning for a device. This should avoid having to close and open the screen to check if the device is connected to Spike.
+
+* ENHANCEMENT: Today widget line colouring transitions are now much more accurate. This only applies to mg/dL users. I want to give a special thanks to Farshid Ghods, the developer that made the original colouring code for the PNChart library, for putting up with me. We spent weeks emailing each other back and forth and testing the changes until we got it right. Thank you for your patience, Farshid!
+
+* ENHANCEMENT: Popup that shows a warning when another app is trying to connect to the same transmitter will only show a maximum of 5 times in case of false positives. (Johan Degraeve)
+
+* ENHANCEMENT: New alternative method for suspension prevention. If you're one of the 3-4 users that reported missed readings due to iOS suspending Spike, please go to settings -> advanced and try the alternative method. Be sure to read the instructions.
+
+* ENHANCEMENT: Alarm Snoozer popup now displays current glucose value.
+
+* FIX: No more double popups on initial calibrations (after starting a new sensor). No more having to, sometimes, enter a third calibration for Spike to start showing glucose values in the chart.
+
+* FIX: App badge does not disappear anymore when an alarm or any other notification is fired. 
+
+* FIX: Several other small overall fixes and improvements.
+
+* NOTE: There seems to still be an issue that sometimes (rarely) the app may freeze and close. This is a very hard to track bug because it happens rarely and sporadically. As soon as I'm able to track the root cause of this, it will be fixed and will push a new update to TestFlight.
+
+## 1.0.9
+
+* ENHANCEMENT: Better handling of check mute status. It will check mute only if phone mute alert is on. Code will consume less CPU cycles as well and user should not have interruptions every 5 minutes when listening to audio if the mute switch is off in Spike's alarm settings (Johan Degraeve)
+
+* ENHANCEMENT: Lock screen notifications that show the glucose value every 5 minutes are now turned off by default for new Spike users. (Ability to set time intervals for these notifications is coming soon)
+
+* ENHANCEMENT: User can now set lower/higher ranges for alarms and glucose thresholds in settings.
+
+* ENHANCEMENT: Better handling of all popups when Spike is in the background/foreground.
+
+* ENHANCEMENT: Users on mmol/L can now insert commas (,) in the calibration popup.
+
+* ENHANCEMENT: Updated Apple Watch instructions with all known compatible watch faces. (Thank you Daniel Fernandez Garcia, Kamil Armacki & Phil Taylor)
+
+* FEATURE: Press and hold the PieChart for 1 second to activate/deactivate the "No Lock" feature. (Requested by Johan Degraeve)
+
+* FEATURE: New "App Inactive" alert. Turned on by default for all users. Can be disabled in Settings -> Alarms. If Spike is inactive for more than 10 minutes it will fire an alert, even if Spike is closed or crashed. This can happen if iOS closed Spike in a cleaning process or the system ran low on memory, Bluetooth antenna is not being able to receive glucose readings from transmitters, etc. This should keep everyone safer, especially during the night.
+
+* FIX: If an alarm fires and the user opens Spike within 30 seconds, not via notification but by clicking the app icon, unlocking the phone or from the app switcher, the Snooze Alarm Popup will now show. Users can still snooze their alarms from the lock screen notification if they choose so. (Johan Degraeve)
+
+* FIX: Calibration request popup should now appear even if the screen is locked or Spike is in the background. Just bring Spike to the foreground and the popup will be there waiting for you.
+
+* FIX: While an alarm is repeating, if the user deletes the alarm from the settings screen, the alarm now stops firing.
+
+* FIX: Other overall fixes and code optimisations.
+
+* NOTE: Nightscout follower mode is ready but requires more testing. It was supposed to be available in this update but it has been postponed for the next. It will be out soon!
+
+## 1.0.8
+
+* FIX: Calibration alarm now correctly saves the time interval when in mmol/L. 
+
+* FIX: Crash Report & Disclaimer screens had a small bug when opening.
+
+* FIX: A rare code exception on the chart that prevented the chart from showing.
+
+* FIX: Chart being in the future AKA DeLorean Syndrome :)
+
+* TWEAK: Popups are now only rendered when Spike comes to the foreground. If popups need to be shown while Spike is in the background, they are now saved in a queue and displayed when the user opens Spike. Spike can't write pixels to the GPU while in the background otherwise it crashes (Starling framework limitation). This might fix freezes that some remaining users are still experiencing.
+
+* TWEAK: Enhancements in internal tracing and G4 instructions strings.
+
+* TWEAK: Better on screen tutorial messages for different transmitter types.
+
+Special thanks to Johan Degraeve for helping me debug and also for contributing to some of these fixes as well! 2 are better than 1!
+
+## 1.0.7
+
+* FIX: Advanced Settings are now correctly saved in database after restarting Spike. After upgrading to this version, please set your advanced settings again.
+
+* FIX: Upgraded the BlueTooth library to the latest version. Seems to be more stable for people on iOS 11.
+
+* FIX: Added some safe guards to the Loop Offline code. If Spike receives a badly formed request, it should not crash.
+
+* FIX: Several other small tweaks to try and mitigate a crash that some users are experiencing.
+
+* FIX: Chart should not display readings before the initial 2 calibrations. Needs further testing.
+
+* FEATURE: Glucose readings management: You can now see your last 24h of readings in a list and delete bad readings. This feature is accessible through the upper right menu of the chart screen, under "Readings". Use with caution! 
+
+* FEATURE: Added an exception manager. If Spike crashes, when you restart it it should now show a popup asking you if you want to send the crash log to the developer team. This will help us further debug Spike.
+
+* FEATURE: Added menu section "Help" that allows the user to trigger a visual guide/tutorial on how to setup a transmitter and start a sensor.
+
+* FEATURE: If Spike is in the background for more than 5 minutes, when the user returns to Spike it will automatically show the chart screen.
+
+* TWEAK: Removed third party library that manages low memory events. I'm not sure if this is library can cause crashes and is not really needed.
+
+## 1.0.6
+
+* FIX: Stability improvements for BluCon users.
+
+* FIX: Several fixes and stability improvements for the selected few users that were experiencing missed readings (gaps). Hopefully this time around Spike is more stable for you.
+
+* FIX: App badge now displays glucose value even when the user is LOW or HIGH.
+
+* FIX: More layout fixes for iPhone X. Nightscout view also displays correctly now. Will adjust the layout of the chart screen in the next update. Thank you to Nate Travers for helping me test this in his iPhone X. You rock!
+
+* FEATURE: New advanced settings screen. All advanced users should check it out, especially those that were experiencing missed readings. Go to Settings -> Advanced.
+
+* FEATURE: Main chart can now be dynamic or fixed size. Configure settings in Settings -> Chart -> Scale.
+More to come, soon...
+
+## 1.0.5
+
+* Minor changes to the watch settings screen to try to mitigate a bug that happens sporadically and doesn't allow users to select a calendar. Might still need more fixes.
+
+* Fixed iPhone X black bars at the top and bottom of the screen. Thank you to Josh Flynt for helping me test this in his iPhone X.
+
+* Improvements in the Loop Offline feature to make it more reliable.
+
+* Major fix for Transmiter PL users. It should work now. Thank you to Marek Macner for helping me test it!
+
+* Made some overall improvements in bluetooth connections.
+
+* Fix when editing a glucose alarm, it always showed 33.3 for mmol/L users. Also fix for missed readings alarm for mmol/L users, the time interval value was being incorrectly calculated. 
+Several overall small fixes and improvements.
+
+## 1.0.4
+
+* Added more debug messages to Nightscout and Dexcom connectors to provide better support in case someone has problems with any of these services.
+
+* The Today Widget was not coloring the main glucose label correctly while in mmol/L and the chart was not displaying values as it should (also while in mmol/L). Both issues have been fixed.
+
+* Removed support for dynamic coloring of the line in the Today Widget (to reflect high, in range and low values) while in mmol/L. It doesn't work well because the coloring ranges in the line need to be whole numbers, doesn't work with decimals. So, for mmol/L, the line is now always a solid color. To make up for mmol/L users, they now have a setting inside Spike to customize the line color. Mg/dL users continue to have a dynamic line that changes color if the glucose values are high, in range or low.
+
+* Fixed a bug that prevent alarms from being properly snoozed.
+
+* Added an option for "Entire Day" when creating/editing alarms.
+
+## 1.0.2
+
+* Fixed a bug in the Apple Watch settings screen.
+
+* Improved layout of "Add Alarm" popup on larger screens.
+
+* Improved Offline Loop feature.
+
+## 1.0.1
+
+* Initial Beta Release
