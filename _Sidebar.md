@@ -1,6 +1,6 @@
 **Changelog**
 
-* [Changelog](https://github.com/SpikeApp/Spike/wiki/changelog)
+* [Changelog](https://github.com/SpikeApp/Spike/wiki/Changelog)
 
 **Integration**
 
