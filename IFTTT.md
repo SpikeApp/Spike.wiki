@@ -156,6 +156,38 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Snooze time in minutes.
     * Value 3: N/A.
 
+* **IOB Updated:** Enabling this option in Spike's settings will trigger the spike-iob event every time your IOB is updated after adding, deleting and editing a treatment. Spike will also trigger the spike-iob event every time a new reading arrives from the transmitter.
+    * Value 1: IOB value.
+    * Value 2: N/A.
+    * Value 3: N/A.
+
+* **COB Updated:** Enabling this option in Spike's settings will trigger the spike-cob event every time your COB is updated after adding, deleting and editing a treatment. Spike will also trigger the spike-cob event every time a new reading arrives from the transmitter.
+    * Value 1: COB value.
+    * Value 2: N/A.
+    * Value 3: N/A.
+
+* **IOB & COB Updated:** When both IOB and COB options are enabled, Spike will not trigger the previous two events (spike-iob and spike-cob). Instead it will trigger the spike-iobcob event every time your IOB/COB is updated after adding, deleting and editing a treatment. Spike will also trigger the spike-iobcob event every time a new reading arrives from the transmitter.
+    * Value 1: IOB value.
+    * Value 2: COB value.
+    * Value 3: N/A.
+
+* **Treatments:** Enabling these options in Spike's settings will trigger the corresponding treatment's events: spike-treatment-added, spike-treatment-deleted and spike-treatment-updated every time the user adds, deletes or edits a treatment. The same events are triggered for all treatments. Spike will only trigger treatments that are enabled in Spike's Settings - Integration - IFTTT.
+
+  * **Added:**</br>
+    * Value 1: Treatment Type.
+    * Value 2: Treatment Value.
+    * Value 3: Treatment Time.
+
+  * **Deleted:**</br>
+    * Value 1: Treatment Type.
+    * Value 2: Treatment Value.
+    * Value 3: Treatment Time. 
+
+  * **Updated:**</br>
+    * Value 1: Treatment Type.
+    * Value 2: Treatment Value.
+    * Value 3: Treatment Time. 
+
 ## Understanding IFTTT
 One important thing to understand about IFTTT is that recipes you create are specific to your IFTTT account. You can’t, for example, create a recipe to send a notification to a different caregiver’s phone. That caregiver would have to also have an IFTTT account, a maker key, and individual recipes, and that caregiver’s maker key would need to be added to Spike's IFTTT settings (comma separated).
 
