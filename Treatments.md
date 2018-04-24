@@ -76,7 +76,7 @@ All treatments on the chart are interactive. The user can touch on a treatment a
 
 #### From Treatments Manager
 
-For more editing granularity it's recommended to use the Treatment Manager. The manager is available from the + menu on the chart screen, by selecting the last option "Treatments". A new screen will appear with a list of all treatments inserted in the last 24H. The user will be able to delete treatments or edit them with more granularity than the callout displayed on the chart.
+For more editing granularity it's recommended to use the Treatments Manager. The manager is available from the + menu on the chart screen, by selecting the last option "Treatments". A new screen will appear with a list of all treatments inserted in the last 24H. The user will be able to delete treatments or edit them with more granularity than the callout displayed on the chart.
 
 ## Syncing Treatments
 
