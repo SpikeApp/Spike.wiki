@@ -58,11 +58,11 @@ In Spike, treatments can be added by going to the + menu on the chart screen. Th
 
 After the Workflow Today Widget has been configured with Spike treatments, the user just needs to select the desired treatment, insert the corresponding values and click ok. The Today Widget will send the treatment to Spike's internal server and it will be added to the chart and synced to Nightscout, Apple/Pebble Watch, HealthKit, etc.
 
-Unfortunately Workflow doesn't have an alphanumeric keyboard (only numeric) so there's no way to add a custom note on the fly. The user can only have predefined notes on the Today Widget and Apple Watch. Instructions on how to create predefined notes are available in the configuration email sent in Settings - Treatments (Email Widget/Watch Configurations button).
+Unfortunately Workflow doesn't have an alphanumeric keyboard (only numeric) so there's no way to add a custom note on the fly. The user can only have predefined notes on the Today Widget and Apple Watch. Instructions on how to create predefined notes are available in the configuration e-mail sent in Settings -> Treatments (Email Widget/Watch Configurations button).
 
 #### Apple Watch
 
-Apple Watch also uses the Workflow app to insert treatments in the exact same way it's done on the Today Widget. After installing the Workflow app on the device, make sure it's also installed on the Apple Watch (it can be done inside the Watch app on the phone). The Today Widget workflows will be synced to the Apple Watch automatically. It's highly recommended to keep the Workflow app on the Apple Watch dock for easy access.
+Apple Watch also uses the Workflow app to insert treatments in the exact same way it's done on the Today Widget. After installing the Workflow app on the device, make sure it's also installed on the Apple Watch (this can be done inside the Watch app on the phone). The Today Widget workflows will be synced to the Apple Watch automatically. It's highly recommended to keep the Workflow app on the Apple Watch dock for easy and quick access.
 
 #### Pebble Watch
 
