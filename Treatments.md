@@ -81,30 +81,30 @@ For more editing granularity it's recommended to use the Treatments Manager. The
 ## Syncing Treatments
 
 #### Nightscout
-Spike will automatically sync treatments to Nightscout if the user has Nightscout enabled in Settings - Share. The syncing process is done automatically and doesn't require user interaction. Treatments can also be synced from Nightscout to Spike if the "Download NS Treatments" option is enabled in Settings - Treatments. All treatments added, deleted, edited or moved in Spike are synced to Nightscout and all treatments added, deleted, edited or moved in Nightscout are synced to Spike.
+Spike will automatically sync treatments to Nightscout if the user has Nightscout enabled in Settings -> Share. The syncing process is done automatically and doesn't require user interaction. Treatments can also be synced from Nightscout to Spike if the "Download NS Treatments" option is enabled in Settings -> Treatments. All treatments added, deleted, edited or moved in Spike are synced to Nightscout and all treatments added, deleted, edited or moved in Nightscout are synced to Spike.
 
 #### Today Widget
-Real time IOB and COB is synced to the Today Widget every time a new treatment is added, deleted, edited or moved. Synchronisation to the Today Widget will also happen every time a new reading arrives from the transmitter.
+Real time IOB and COB are synced to the Today Widget every time a new treatment is added, deleted, edited or moved. Synchronisation to the Today Widget will also happen every time a new reading arrives from the transmitter.
 
 #### Apple Watch
-Real time IOB and COB can be synced directly to the Apple Watch complication. To enable this feature, please go to Spike's Settings - Watch. The user can enable IOB, COB or both. Due to space constrains, IOB and/or COB can't be displayed at the same time as the user's name, the user will need to choose one or the other.
+Real time IOB and COB can be synced directly to the Apple Watch complication. To enable this feature, please go to Spike's Settings -> Watch. The user can enable IOB, COB or both. Due to space constrains, IOB and/or COB can't be displayed at the same time as the user's name, the user will need to choose one or the other.
 
-IOB and COB can also be synced to compatible Apple Watch apps that are able to connect directly to Spike (see Settings - Integration - Internal HTTP Server for instructions).
+IOB and COB can also be synced to compatible Apple Watch apps that are able to connect directly to Spike (see Settings -> Integration -> Internal HTTP Server for instructions).
 
 #### Pebble Watch
-IOB and COB can be synced directly to a Pebble Watch when using compatible watch faces like CGM Skyline. To configure Pebble watch faces to connect directly to Spike please read instructions in Settings - Integration - Internal HTTP Server.
+IOB and COB can be synced directly to a Pebble Watch when using compatible watch faces like CGM Skyline. To configure Pebble watch faces to connect directly to Spike please read instructions in Settings -> Integration -> Internal HTTP Server.
 
 #### Garmin Watch
-Compatible Garmin watch apps will also display real time IOB and COB. To configure your Garmin watch to connect directly to Spike please read instructions in Settings - Integration - Internal HTTP Server. A list of compatible Garmin watch apps is available [here](https://apps.garmin.com/en-US/developer/f9420c47-810f-47ac-a7dd-9fa7b8ecd22d/apps).
+Compatible Garmin watch apps will also display real time IOB and COB. To configure your Garmin watch to connect directly to Spike please read instructions in Settings -> Integration -> Internal HTTP Server. A list of compatible Garmin watch apps is available [here](https://apps.garmin.com/en-US/developer/f9420c47-810f-47ac-a7dd-9fa7b8ecd22d/apps).
 
 #### Health Kit
-Spike can add insulin, carbs and glucose directly to HealthKit. This option can be enabled in Spike's Settings - Share - HealthKit. The user can also manage what type of treatments are synced to HealthKit by opening the Health app and selecting Spike from the Sources tab.
+Spike can add insulin, carbs and glucose directly to HealthKit. This option can be enabled in Spike's Settings -> Share -> HealthKit. The user can also manage what type of treatments are synced to HealthKit by opening the Health app and selecting Spike from the Sources tab.
 
 #### IFTTT
 Adding, deleting or editing treatments can also trigger IFTTT applets. The same is true for changes in IOB and COB. To learn how to configure Spike to use IFTTT please read the WiKi available [here](https://github.com/SpikeApp/Spike/wiki/IFTTT).
 
 ## Followers
-Spike followers can see all of the master's treatments, either by following through a Nightscout site or Spike to Spike mode if both phones are connected to the same WiFi network.
+Followers can see all master's treatments, either by following through a Nightscout site or Spike to Spike mode if both phones are connected to the same WiFi network.
 
 Followers will only be able to see the master's treatments. They won't be able to add, delete, edit or move treatments. The master's IOB and COB will also be displayed on the follower's phone.
 
