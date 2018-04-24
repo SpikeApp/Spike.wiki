@@ -50,57 +50,57 @@ Now that the profile has been configured, additional settings can be found in Se
 
 Treatments can be added directly in the Spike app, from a Today Widget or an Apple/Pebble Watch.
 
-### Spike
+#### Spike
 
 In Spike, treatments can be added by going to the + menu on the chart screen. The user will be presented with a list of available treatments. Selecting a treatment will show a popup where different values can be inserted (insulin, carbs, notes, etc.). The user has the option to define the time when the treatment occurred (past or present).
 
-### Today Widget
+#### Today Widget
 
 After the Workflow Today Widget has been configured with Spike treatments, the user just needs to select the desired treatment, insert the corresponding values and click ok. The Today Widget will send the treatment to Spike's internal server and it will be added to the chart and synced to Nightscout, Apple/Pebble Watch, HealthKit, etc.
 
 Unfortunately Workflow doesn't have an alphanumeric keyboard (only numeric) so there's no way to add a custom note on the fly. The user can only have predefined notes on the Today Widget and Apple Watch. Instructions on how to create predefined notes are available in the configuration email sent in Settings - Treatments (Email Widget/Watch Configurations button).
 
-### Apple Watch
+#### Apple Watch
 
 Apple Watch also uses the Workflow app to insert treatments in the exact same way it's done on the Today Widget. After installing the Workflow app on the device, make sure it's also installed on the Apple Watch (it can be done inside the Watch app on the phone). The Today Widget workflows will be synced to the Apple Watch automatically. It's highly recommended to keep the Workflow app on the Apple Watch dock for easy access.
 
-### Pebble Watch
+#### Pebble Watch
 
 Pebble can be used to insert treatments in Spike by either using the PinIt or Careportal app. Please refer to the configuration e-mail to learn how to add these apps to your Pebble Watch. It's important to note that the Careportal app has some treatments not supported by Spike (mainly directed to pump users). Spike will only accept supported treatments, the ones listed at the top of this WiKi.
 
 ## Edit a treatment
 
-### From Chart
+#### From Chart
 
 All treatments on the chart are interactive. The user can touch on a treatment and a callout will appear with the treatment's details. Options to move or delete the treatment are also present.
 
-### From Treatments Manager
+#### From Treatments Manager
 
 For more editing granularity it's recommended to use the Treatment Manager. The manager is available from the + menu on the chart screen, by selecting the last option "Treatments". A new screen will appear with a list of all treatments inserted in the last 24H. The user will be able to delete treatments or edit them with more granularity than the callout displayed on the chart.
 
 ## Syncing Treatments
 
-### Nightscout
+#### Nightscout
 Spike will automatically sync treatments to Nightscout if the user has Nightscout enabled in Settings - Share. The syncing process is done automatically and doesn't require user interaction. Treatments can also be synced from Nightscout to Spike if the "Download NS Treatments" option is enabled in Settings - Treatments. All treatments added, deleted, edited or moved in Spike are synced to Nightscout and all treatments added, deleted, edited or moved in Nightscout are synced to Spike.
 
-### Today Widget
+#### Today Widget
 Real time IOB and COB is synced to the Today Widget every time a new treatment is added, deleted, edited or moved. Synchronisation to the Today Widget will also happen every time a new reading arrives from the transmitter.
 
-### Apple Watch
+#### Apple Watch
 Real time IOB and COB can be synced directly to the Apple Watch complication. To enable this feature, please go to Spike's Settings - Watch. The user can enable IOB, COB or both. Due to space constrains, IOB and/or COB can't be displayed at the same time as the user's name, the user will need to choose one or the other.
 
 IOB and COB can also be synced to compatible Apple Watch apps that are able to connect directly to Spike (see Settings - Integration - Internal HTTP Server for instructions).
 
-### Pebble Watch
+#### Pebble Watch
 IOB and COB can be synced directly to a Pebble Watch when using compatible watch faces like CGM Skyline. To configure Pebble watch faces to connect directly to Spike please read instructions in Settings - Integration - Internal HTTP Server.
 
-### Garmin Watch
+#### Garmin Watch
 Compatible Garmin watch apps will also display real time IOB and COB. To configure your Garmin watch to connect directly to Spike please read instructions in Settings - Integration - Internal HTTP Server. A list of compatible Garmin watch apps is available [here](https://apps.garmin.com/en-US/developer/f9420c47-810f-47ac-a7dd-9fa7b8ecd22d/apps).
 
-### Health Kit
+#### Health Kit
 Spike can add insulin, carbs and glucose directly to HealthKit. This option can be enabled in Spike's Settings - Share - HealthKit. The user can also manage what type of treatments are synced to HealthKit by opening the Health app and selecting Spike from the Sources tab.
 
-### IFTTT
+#### IFTTT
 Adding, deleting or editing treatments can also trigger IFTTT applets. The same is true for changes in IOB and COB. To learn how to configure Spike to use IFTTT please read the WiKi available [here](https://github.com/SpikeApp/Spike/wiki/IFTTT).
 
 ## Followers
