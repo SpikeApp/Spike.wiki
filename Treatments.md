@@ -44,7 +44,7 @@ Now that the profile has been configured, additional settings can be found in Se
 
 * **Read Instructions:** Will take you to this WiKi.
 
-* **Email Widget/Watch Configurations:** This button will present the user with a popup asking for an e-mail address so Spike can send an e-mail with instructions on how to configure a Today Widget and Apple/Pebble Watch in order to remotely insert treatments. For the Today Widget and Apple Watch, Spike uses the free app [Workflow](https://itunes.apple.com/us/app/workflow/id915249334). For Pebble Watches, Spike can either use the [Careportal](https://apps.getpebble.com/en_US/application/57472250ab434df47b00000a) or [PinIt](https://apps.getpebble.com/en_US/application/571c0848c2ab00c513000025) apps (both free).
+* **Email Widget/Watch Configurations:** This button will present the user with a popup asking for an e-mail address so Spike can send an e-mail with instructions on how to configure a Today Widget and Apple/Pebble Watch in order to remotely insert treatments. For the Today Widget and Apple Watch, Spike uses the free app [Workflow](https://itunes.apple.com/us/app/workflow/id915249334). For Pebble Watches, Spike can either use the [Careportal](https://apps.getpebble.com/en_US/application/57472250ab434df47b00000a) or [PinIt](https://apps.getpebble.com/en_US/application/571c0848c2ab00c513000025) app (both free).
 
 ## Add a treatment
 
