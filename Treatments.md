@@ -72,7 +72,7 @@ Pebble can be used to insert treatments in Spike by either using the PinIt or Ca
 
 #### From Chart
 
-All treatments on the chart are interactive. The user can touch on a treatment and a callout will appear with the treatment's details. Options to move or delete the treatment are also present.
+All treatments on the chart are interactive. The user can touch on a treatment and a callout will appear with details about the treatment. Options to move or delete the treatment are also available.
 
 #### From Treatments Manager
 
