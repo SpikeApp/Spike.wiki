@@ -1,3 +1,65 @@
+## 2.0.0
+
+* FEATURE: First version of treatments is here!!!
+
+1) Spike now supports the following treatments: Bolus (insulin), Carbs, Meal, BG Check, Notes, Calibration and Sensor Start. All treatments are displayed directly on the chart. Use the + menu to add a treatment.
+
+2) Use the "Treatments" button available on the same menu to have a detailed list of all your treatments. You will be able to edit all treatments with great granularity. Treatments can also be deleted and moved directly from the chart. Click the treatment on the chart to be presented with options.
+
+3) Ability to add treatments directly from a Today Widget, Apple Watch and Pebble Watch without unlocking your device. Check instructions in Settings -> Treatments
+
+4) Insulin and carbs are also added to HealthKit (Johan)
+
+5) All treatments are synced automatically to Nightscout. Add, edit, delete or move a treatment in Spike and it will sync changes to Nightscout instantaneously.
+
+6) Add, delete, edit or move a treatment in Nightscout and it will be synced automatically to Spike (can take up to 5 minutes for changes to be synced in order to save battery life but it normally happens instantaneously)
+
+7) Ability to add multiple insulins in Spike, as well as your carb absorption rate.
+
+8) Spike will calculate IOB (Insulin-On-Board) and COB (Carbs-On-board) automatically in real time. You can also scroll back on the chart and know exactly the IOB and COB amount at a specific time of the day.
+
+9) Ability to use multiple insulins with different DIA's (Duration of Insulin Action) and Spike will calculate the combined IOB of them all.
+
+10) Today Widget has been updated to display real time IOB and COB.
+
+11) IOB and COB can also be synced to your Apple Watch complication (activate in Settings -> Watch), Pebble Watch and Garmin Watch. Know exactly how much insulin/carbs are active in your body just by glancing at your watch.
+
+12) New chart screen layout. Spike now uses pills to display IOB, COB, time ago and delta.
+
+13) IFTTT support for all treatments. You can trigger treatment added, deleted, edited as well as IOB and COB.
+
+14) Ability to fine tune a lot of settings for treatments like colors, visibility of IOB and COB, etc. Head over to Settings -> Treatments.
+
+15) Follower will also be able to see master's treatments, IOB and COB. For obvious reason a follower can't add, edit or delete treatments. Spike to Spike follower mode will also sync treatments.
+
+This is just the first version of treatments and it's more directed at MDI (pen) users. Subsequent versions will bring more features and will also be more directed at pump users.
+
+* FEATURE: A second Today Widget has been added that mimics the fullscreen view. Spike now comes bundled with 2 Today Widgets.
+
+* FEATURE: Press & hold the pie chart for 1 second and No Lock + Fullscreen view will automatically activate. Press and hold anywhere on the Fullscreen view for 1 second and it will close it.
+
+* FEATURE: Ability to round mg/dL values on the chart view. Activate this option in Settings -> General.
+
+* FEATURE: You can now use Dexcom Share even with non Dexcom transmitters like MiaoMiao, BluCon, etc. Read instructions in Settings -> Share -> Dexcom Share.
+
+* FEATURE: User will receive a notification when the Libre sensor is about to expire (MiaoMiao only). (Johan)
+
+* ENHANCEMENT: Added instructions in Settings -> Integration -> Internal HTTP Server for connecting FitBit watches to Spike.
+
+* ENHANCEMENT: User email and name, when filling a bug report, will now be saved in database so the user doesn't have to fill them again on subsequent bug reports. (Johan)
+
+* ENHANCEMENT: Ability to set default snooze time in alerts up to 9.999 minutes (165.65 hours)
+
+* ENHANCEMENT: Support for MiaoMiao low battery alarms.
+
+* FIX: Bug introduced in version 1.1.5 that would not show the alarm snoozer when the user swiped the lock screen notification has been fixed. Sorry about that!
+
+* FIX: Sometimes Dexcom Share service would not automatically start after setting it for the first time and would require the user to restart Spike. This is now fixed.
+
+* FIX: After receiving backfill data (MiaoMiao & BluCon) the most recent reading was not uploaded to Nightscout / Dexcom Share. It's fixed now.
+
+* FIX: Several overall fixes for small bugs that we were able to catch due to the Global Exception Handling feature introduced in version 1.1.5.
+
 ## 1.1.5
 * FEATURE: MiaoMiao support! MiaoMiao is a powerful new transmitter for Libre sensors. With MiaoMiao, Spike will automatically start your sensor based on the time and date you activated it with the Libre Reader, LibreLink app or any third party app like Glimp S so no need for the user to manually start a sensor in Spike. As soon as you open Spike it will automatically fetch your current glucose value so you don't have to wait for the next reading. User also has the option to request readings on-demand (upper right "three dots" menu) any time he/she wants to know the current glucose value. Spike supports 8h backfill data with MiaoMiao. The last 25-30 minutes of data come in 5min intervals, the previous data comes in 15min intervals. When you add your initial calibration after starting a new sensor, Spike will apply it to all backfill data present in MiaoMiao, this means you'll have values collected during the warmup period on Spike's chart. Johan Degraeve did an incredible job adding support for MiaoMiao, I can't stress this enough! What we though was going to be a straightforward process turned out to be quite complicated. Johan used a lot of skill and resourcefulness to make this a reality. Incredible job, brother! My hat is off to you. I just ported his code, adapted to Spike and added the on-demand and a few other features. All kudos to Johan! It's times like this that make me really grateful to have you on team Spike! Special thanks also to tzachi-dar and JamOrHam from team xDrip+ for the initial implementation of the MiaoMiao protocol.  
 
