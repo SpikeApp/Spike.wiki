@@ -4,7 +4,7 @@ Since version 2.0.0 Spike now supports the following treatments:
 * **Carbs:** Ingestion of carbohydrates. Usually done when glucose levels are running low or the user eats a snack.
 * **Meal:** Represents a meal consisting of carbohydrates and an insulin bolus. A meal treatment combines the carb and bolus treatments into one.
 * **BG Check:** A visual representation of the current glucose level measured with a meter.
-* **Note:** A brief record describing a specific event like "out for a run", "launch with friends", etc.
+* **Note:** A brief record describing a specific event like "out for a run", "lunch with friends", etc.
 * **Calibration:** Calibrations are added automatically to the Chart whenever the user calibrates the sensor.
 * **Sensor Start:** Sensor Starts are added automatically to the Chart whenever the user starts a new sensor.
 
