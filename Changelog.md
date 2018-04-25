@@ -1,3 +1,7 @@
+## 2.0.1
+
+* FIX: Fixes a crash at app boot if the user have not previously authorised Spike to access HealthKit before upgrading to version 2.0.0.
+
 ## 2.0.0
 
 * FEATURE: First version of treatments is here!!!
