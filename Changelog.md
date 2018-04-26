@@ -1,3 +1,11 @@
+## 2.0.2
+
+* FIX: Fixes an issue where Spike would incorrectly make changes to Nightscout treatments for Loop/OpenAPS users which would result in Nightscout reporting incorrect values for IOB and COB. With this update Spike will not make any changes to existing Nightscout treatments. If you're a Loop/OpenAPS user be sure to enable the "Loop/OpenAPS User" option in Settings -> Treatments.
+
+* FIX: BG Check treatment added directly from within Spike now accepts up to 4 characters to make it compatible with mmol/L users.
+
+* ENHANCEMENT: Small layout adjustments for the chart screen on iPhone X. Might need further improvements depending on user feedback.
+
 ## 2.0.1
 
 * FIX: Fixes a crash at app boot if the user had not previously authorised Spike to access HealthKit before upgrading to version 2.0.0.
