@@ -48,7 +48,9 @@ Now that the profile has been configured, additional settings can be found in Se
 
 ## Add a treatment
 
-**Treatments can be added directly in the Spike app, from a Today Widget or an Apple/Pebble Watch. Loop/OpenAPS users should NOT insert treatments in Spike. Treatments should be inserted in Loop/OpenAPS and they will later be synced automatically to Spike. Inserting treatments in Spike is only for MDI/Pen users.**
+Treatments can be added directly in the Spike app, from a Today Widget or an Apple/Pebble Watch. 
+
+**Loop/OpenAPS users should NOT insert treatments in Spike. Treatments should be inserted in Loop/OpenAPS and they will later be synced automatically to Spike. Inserting treatments in Spike is only for MDI/Pen users.**
 
 #### Spike
 
