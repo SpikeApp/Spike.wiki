@@ -102,7 +102,7 @@ Compatible Garmin watch apps will also display real time IOB and COB. To configu
 #### Health Kit
 Spike can add insulin, carbs and glucose directly to HealthKit. This option can be enabled in Spike's Settings -> Share -> HealthKit. The user can also manage what type of treatments are synced to HealthKit by opening the Health app and selecting Spike from the Sources tab.
 
-**Loop users MUST disable HealthKit for Spike** otherwise they will have duplicate entries in HealthKit and it will make Loop deliver more insulin than needed. HealthKit can be disabled in Spike by going to Settings -> Share -> HealthKit or by opening the Health app, navigating to Sources and disabling all options for Spike.
+**Loop users MUST disable HealthKit for Spike** otherwise they will have duplicate entries in HealthKit and it will make Loop deliver more insulin than needed. HealthKit can be disabled in Spike by going to Settings -> Share -> HealthKit or by opening the Health app, navigating to Sources and disabling all options for Spike (glucose can be left on).
 
 #### IFTTT
 Adding, deleting or editing treatments can also trigger IFTTT applets. The same is true for changes in IOB and COB. To learn how to configure Spike to use IFTTT please read the WiKi available [here](https://github.com/SpikeApp/Spike/wiki/IFTTT).
