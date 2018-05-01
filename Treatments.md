@@ -1,6 +1,6 @@
 Since version 2.0.0 Spike now supports the following treatments:
 
-* **Bolus:** Administration of insulin, either by using a pen or a pump. It normally represents a correction done when glucose levels are running high.
+* **Bolus:** Administration of insulin, either by using a pen or a pump. It normally represents a correction done when glucose levels are running high. The bolus treatment is not meant to be used with basal insulins.
 * **Carbs:** Ingestion of carbohydrates. Usually done when glucose levels are running low or the user eats a snack.
 * **Meal:** Represents a meal consisting of carbohydrates and an insulin bolus. A meal treatment combines the carb and bolus treatments into one.
 * **BG Check:** A visual representation of the current glucose level measured with a meter. Sometimes the user might want to check blood glucose levels with a meter but doesn't want to calibrate the sensor. This treatment is used to register the measurement in Spike without calibrating the sensor.
