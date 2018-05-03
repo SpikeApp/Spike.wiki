@@ -1,3 +1,43 @@
+## 2.0.4
+
+* FEAUTURE: Spike now comes bundled with an Apple Watch app! The watch allows you see your current glucose value, delta, time ago, velocity per minute, 30 minute prediction, IOB, COB, A1C, average glucose, high, low & in range percentages as well as 1h, 3H, 6H, 12H, 24H graph. It comes bundled with two views: chart and fullscreen (force touch app to access options). It also has a complication shortcut for quick access. All Spike settings like colors, glucose thresholds and units are automatically synced to the watch. Internal HTTP Server needs to be enabled in Spike (Settings -> Integration). The chart rendering requires an internet connection but everything else works completely offline. Special thanks to perceptus.org, Ken Stack, Katie Disimone and others for the initial work on this app (originally called nsapple). I've made extensive modifications to the code to make it faster, require less data and also added more features for Spike users. Spike's internal server was also modified to included a dedicated endpoint for the watch app. (Requires WatchOS 3.0 or later, works with all Apple Watches) 
+
+* ENHANCEMENT: Support for BlueReader battery info. (Johan)
+
+* ENHANCEMENT: BlueReader sensor age shown in status screen. (Johan)
+
+* ENHANCEMENT: Support for BlueReader and Transmiter PL low battery alarms. (Johan)
+
+* ENHANCEMENT: Blucon automatically start/stop sensor based on sensor age. (Johan)
+
+* ENHANCEMENT: Complete revamp of the Bluetooth code to make it more readable and efficient. (Johan)
+
+* ENHANCEMENT: Default insulin will now show as first option on the "Add Treatment" popup.
+
+* ENHANCEMENT: Default calibration alarm for new users. 1 request every 24h from 8AM till 11PM. (Johan)
+
+* ENHANCEMENT: Revamped Fullscreen View layout. Now includes IOB/COB, bigger fonts and bigger delta arrow.
+
+* ENHANCEMENT: New formatting for time ago label on the chart and sensor age on the Sensor Screen.
+
+* ENHANCEMENT: Internal HTTP Server now comes enabled by default for new users.
+
+* FIX: BG Check treatments for mmol/L users were being uploaded to Nightscout as mg/dL. It's fixed now.
+
+* FIX: Old versions of Nightscout's mongo database return the user's profile data in a different format and would make Spike not display treatments. Spike now supports both the old and new format and treatments should display correctly.
+
+* FIX: COB now displays correctly when not using the default carb absorption rate of 30g per hour.
+
+* FIX: Sometimes the alarm snoozer popup would crash Spike after unlocking the device to perform a snooze.
+
+* FIX: Full screen Today Widget was not displaying correctly on small screen size devices.
+
+* FIX: Layout fixes for the chart screen, especially when treatments are disabled.
+
+* FIX: Readings without calibration are ignored and not added to the Today Widget.
+
+* FIX: As usual, several other small fixes and improvements.
+
 ## 2.0.3
 
 * FIX: Fixes an issue where Spike would incorrectly make changes to Nightscout treatments for Loop/OpenAPS users which would result in Nightscout reporting incorrect values for IOB and COB. With this update Spike will not make any changes to existing Nightscout treatments. If you're a Loop/OpenAPS user be sure to enable the "Loop/OpenAPS User" option in Settings -> Treatments.
