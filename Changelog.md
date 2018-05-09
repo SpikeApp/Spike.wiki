@@ -1,3 +1,19 @@
+## 2.0.5
+
+* FEATURE: Time ranges for glucose distribution stats (pie chart) as requested by many users. You can now select stats for 1 day, 2 days, 3 days, 1 week, 2 weeks, 1 month and 3 months. Time ranges can be different (independent) between A1C, average glucose and thresholds (% high, in range, low). Example: You can set A1C for the last 3 months but average glucose for the last week, etc. Set ranges by going to Settings -> Chart or just press and hold for 1 second on the stats at the bottom of the chart screen. This feature is not available to followers. Followers only have stats for last 24H of data. A follower doesn't own the master's data, it just borrows it so no data is saved to Spike's internal database which means only the last 24H of data are kept inside Spike.
+
+* FEATURE: Dexcom G5 transmitter reset. You can now reset your G5 internal clock directly on the transmitter screen (Main Menu -> Transmitter). This will reset the internal clock to 0 (Days Since Activation = 0) and will allow you to use expired/refurbished transmitters again with the official Dexcom app or a receiver. When Spike detects that your refurbished transmitter is sending values of 0 (this normally happens due to incorrectly placed batteries) it will ask you if you want to reset it. Resetting the transmitter in these situations tends to fix the issue. This feature is a starting point for an upcoming update that will allow Spike users to use the official Dexcom algorithm and have backfill data (resets every 112 days will be necessary and Spike will do it automatically). It will come at a later time, it still requires substantial amount of development. (Johan & Miguel)
+
+* ENHANCEMENT: Lower GPU memory footprint.
+
+* FIX: Chart time ago formatting when hours > 0.
+
+* FIX: 45º Up arrow was overlapping the glucose value textfield on the Fullscreen View... Should display correctly now.
+
+* FIX: When changing Libre sensors, Spike was not correctly stopping the previous sensor. This only affects BluCon and Transmitter PL users. (Johan)
+
+* FIX: Today Widget chart is now fixed for followers. Sorry about that. This bug was introduced in version 2.0.4 due to a new feature that ignores readings without calibration.
+
 ## 2.0.4
 
 * FEAUTURE: Spike now comes bundled with an Apple Watch app! The watch allows you see your current glucose value, delta, time ago, velocity per minute, 30 minute prediction, IOB, COB, A1C, average glucose, high, low & in range percentages as well as 1h, 3H, 6H, 12H, 24H graph. It comes bundled with two views: chart and fullscreen (force touch app to access options). It also has a complication shortcut for quick access. All Spike settings like colors, glucose thresholds and units are automatically synced to the watch. Internal HTTP Server needs to be enabled in Spike (Settings -> Integration). The chart rendering requires an internet connection but everything else works completely offline. Special thanks to perceptus.org, Ken Stack, Katie Disimone and others for the initial work on this app (originally called nsapple). I've made extensive modifications to the code to make it faster, require less data and also added more features for Spike users. Spike's internal server was also modified to included a dedicated endpoint for the watch app. (Requires WatchOS 3.0 or later, works with all Apple Watches) 
