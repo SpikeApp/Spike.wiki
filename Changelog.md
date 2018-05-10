@@ -1,3 +1,9 @@
+## 2.0.6
+
+* FIX: The annoying bug in the Today Widget (introduced in version 2.0.4) that was making it not display readings on the graph for followers was only partially fixed. It's 100% fixed now.
+
+* FIX: A1C % was not being correctly calculated for followers when using mmol/L. Spike should now calculate everything correctly.
+
 ## 2.0.5
 
 * FEATURE: Time ranges for glucose distribution stats (pie chart) as requested by many users. You can now select stats for 1 day, 2 days, 3 days, 1 week, 2 weeks, 1 month and 3 months. Time ranges can be different (independent) between A1C, average glucose and thresholds (% high, in range, low). Example: You can set A1C for the last 3 months but average glucose for the last week, etc. Set ranges by going to Settings -> Chart or just press and hold for 1 second on the stats at the bottom of the chart screen. This feature is not available to followers. Followers only have stats for last 24H of data. A follower doesn't own the master's data, it just borrows it so no data is saved to Spike's internal database which means only the last 24H of data are kept inside Spike.
