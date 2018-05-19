@@ -1,3 +1,17 @@
+## 2.0.9
+
+* ENHANCEMENT: Increased graphics quality for glucose markers and all treatments present on the chart. (Miguel)
+
+* ENHANCEMENT: Several optimizations were made to Spike's 3D engine which reflect in less draw calls to the GPU. (Miguel)
+
+* ENHANCEMENT: Better sizing logic for the chart screen header for iPhone X when in portrait and landscape mode. (Miguel)
+
+* FIX: Fixed disappearing display objects for some iPhone X and old devices (ex: iPhone 4S) when switching to landscape mode. Special thanks to Christian Rol for helping me test this on his iPhone X. (Miguel)
+
+* FIX: Landscape support for treatments manager screen was missing. (Miguel)
+
+* FIX: Other small fixes and improvements. (Miguel)
+
 ## 2.0.8
 
 * FEATURE: Spike now supports full rotation mode (portrait and landscape, including upside down). This also makes it possible to mirror Spike to a TV, projector or monitor. If using an Apple TV just AirPlay your device screen to it, if using a conventional TV, projector or monitor you'll need an HDMI adapter. Rotating Spike on older devices like iPhone 4S or older iOS versions like 8.0 can result in strange artefacts being drawn on the screen. This is due to low memory GPUs. I've made all possible tweaks in the code to minimize this but it can happen although rarely. If it does just restart Spike. Recent devices and iOS versions should have no issues. Special thanks to Edgardo Espector for helping me test it on iPhone X. (Miguel)
