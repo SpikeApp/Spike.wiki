@@ -1,3 +1,48 @@
+## 2.1.1
+
+* FEATURE: Insulin and carb absorption curves! When there's active IOB or COB the user can touch those pills to be presented with a graph showing the respective absorption curve and the exact position the user is on the curve. The user will also be able to see the exact time the insulin and/or carbs will be fully absorbed by the body. Available for both masters and followers. Not available for users that have the "Loop/OpenAPS User" option enabled in Settings -> Treatments. (Miguel)
+
+* ENHANCEMENT: When it's time to fire a Calibration Request alarm, Spike will first verify if optimal conditions for calibration are present. If they're not, the user will instead receive a lock screen notification warning him/her and if no calibration is done in the meantime Spike will refire the "Request Calibration" alarm as soon as optimal conditions are met. This will ensure more precise calibrations. (Miguel)
+
+* ENHANCEMENT: When performing a calibration on-demand, Spike will now warn the user if conditions for calibration are not optimal. Users still have the option to ignore the warning and proceed with the calibration. (Miguel)
+
+* ENHANCEMENT: Increased insulin amount precision to 2 decimals for treatments coming from Nightscout. This will ensure compatibility with 640g uploaders (and others). (Miguel)
+
+* ENHANCEMENT: Improved initial GPU textures upload strategy when Spike boots. This should avoid some crashes (Miguel)
+
+* ENHANCEMENT: Several layout and logic enhancements to the "Insert Treatment" popup. Keyboard should not cover part of the popup anymore as long as there's enough room to render everything. (Miguel)
+
+* ENHANCEMENT: Ability to enable/disable the "+ info" pill completely or just specific items. Head over to settings -> treatments for options. (Miguel)
+
+* ENHANCEMENT: For MiaoMiao users, capture rate will not display above 100% even when there's more than 288 readings. This should avoid user confusion. (Miguel)
+
+* ENHANCEMENT: Added more FitBit and Garmin compatible watch faces/apps to Spike's instructions located at Settings -> Integration -> Internal HTTP Server. (Miguel)
+
+* ENHANCEMENT: When users are on mmol/L and insert a Calibration/BgCheck in mg/dL or vice versa, Spike will detect it and do the conversion automatically. (Miguel)
+
+* ENHANCEMENT: Spike now checks the "Last-Modified" header when retrieving treatments from Nightscout. If the header has not changed then no further processing is done. This should save some battery. (Miguel)
+
+* ENHANCEMENT: Spike now queries Nightscout's API only for supported treatments. This will reduce bandwidth and some battery life, especially for pump, Loop and OpenAPS users. (Miguel)
+
+* ENHANCEMENT: Spike now displays the following Nightscout treatments as notes: Pump Battery Change, Suspend Pump, Resume Pump and Announcements. (Miguel)
+
+* ENHANCEMENT: If user deletes a calibration or all calibrations, their visual representation is now deleted on Nightscout. (Miguel)
+
+* ENHANCEMENT: Transmitter settings are now hidden if user is a follower to avoid confusion. (Miguel)
+
+* ENHANCEMENT: For MiaoMiao users, Spike will now display the following warnings: Readings may become inaccurate if sensor age > 14 days; Sensor has not yet been activated with the Libre Reader; Sensor has failed. (Johan)
+REGRESSION: Bluetooth 3rd party library has been downgraded to a previous version to try and mitigate iPhone 7 issues. (Miguel)
+
+* FIX: Libre users sometimes where experiencing HIGH glucose values suddenly displayed as LOW. (Johan)
+
+* FIX: BlueReader battery status was not displayed correctly on the "+ info" pill. (Miguel)
+
+* FIX: Landscape mode in Fullscreen View should now display correctly on iPhone X. (Miguel)
+
+* FIX: Fixes an issue that prevented Spike from sending the integration instructions to the user's email. (Miguel)
+
+* FIX: As usual, other small bug fixes and improvements. (Miguel)
+
 ## 2.1.0
 
 * FEATURE: New pill called "+ info" is now available for all users (masters and followers) on the Chart Screen. When you press on it, Spike will show you a popup with, wait for it.... more info! :) Masters will have the latest raw glucose value, transmitter battery status and sensor age, even when offline. Both masters and followers, when online and connected to a Nightscout site, will also have additional info like: pump status, pump battery, pump reservoir, basal, uploader battery, treatments prediction, IAGE, CAGE, Loop/OpenAPS status, etc. depending on the plugins enabled in Nightscout. (Miguel)
