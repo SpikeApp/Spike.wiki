@@ -82,7 +82,7 @@ For more editing granularity it's recommended to use the Treatments Manager. The
 
 ## View Absorption Curves
 
-Whenever there's active IOB or COB, the user can press on any of those pills to be presented with a graph the displays the absorption curve, the exact position the user is on that curve and the exact time the insulin or carbs will be fully absorbed by the body.
+Whenever there's active IOB or COB, the user can press on any of those pills to be presented with a graph that displays the absorption curve, the exact position the user is on that curve and the exact time the insulin or carbs will be fully absorbed by the body.
 
 This feature is not available for users that have the "Loop/OpenAPS User" option enabled in Settings -> Treatments. 
 
