@@ -1,3 +1,61 @@
+## 2.1.2
+
+* FEATURE: iPad support! The iPad version also works on iPhone/iPodTouch but it doesn't have HealthKit functionality. This is also the preferred Spike version for users < 13 years old, even if using an iPhone/iPodTouch. Request a TestFlight invite for the iPad version at https://spike-app.com (Miguel)
+
+* FEATURE: Request MiaoMiao readings on-demand directly from the Today Widget or Apple Watch. Get the Workflow configuration info in Main Menu -> Transmitter. (Miguel)
+
+* ENHANCEMENT: Upgraded Adobe Air framework to version 29. Many many thanks to Johan for making this possible. This took weeks of hard work (our main Objective-C library had to be rewritten from scratch!) and ensures that Spike can continue being submitted to TestFlight, otherwise it would soon cease to exist! It should also make Spike a bit more stable. (Johan)
+
+* ENHANCEMENT: Upgraded Adobe Air Framework again, now to version 30. (Miguel)
+
+* ENHANCEMENT: Upgraded Starling 3D framework to version 2.4. (Miguel)
+
+* ENHANCEMENT: Upgraded Feathers UI framework to version 3.5.0. (Miguel)
+
+* ENHANCEMENT: Alarm snooze times are now saved to the database. This means if you snooze and alarm and restart Spike/Device the alarm will remain snoozed. (Miguel)
+
+* ENHANCEMENT: Ability to add a time offset (in minutes) to carbs when adding a meal treatment in Spike. This means you can enter a meal where you choose to eat carbs x minutes before/after you bolus. (Miguel)
+
+* ENHANCEMENT: When user tries to add a calibration on-demand and conditions are not optimal, Spike now allows the user to request to be notified as soon as optimal conditions are met. (Miguel)
+
+* ENHANCEMENT: Full revamp of the Apple Watch complication sync code. Ditched the history setting (not needed since Spike now has a dedicated Watch app). This results in less CPU cycles, less sync errors, less battery drain and hopefully no more undeleted events in the calendar. (Miguel)
+
+* ENHANCEMENT: Added screen rotation compatibility to the Chart Today Widget (Miguel)
+
+* ENHANCEMENT: Switched to the Etag header instead of Last-Modified when querying Nightscout treatments as it seems to be broken on versions prior to v0.10.2. Users with issues of Spike not refreshing Nightscout treatments should have everything working now. (Miguel)
+
+* ENHANCEMENT: Changed Nightscout treatments query strategy to increase compatibility with older versions or problematic sites. Users with issues of Spike not not downloading Nightscout treatments should have everything working now (Miguel)
+
+* ENHANCEMENT: Calibration and treatments input keyboard is now of type numeric with decimal keys. (Miguel)
+
+* ENHANCEMENT: URL input fields now display an URL optimized keyboard. E-mail input fields display an E-mail optimized keyboard. (Miguel)
+
+* ENHANCEMENT: Better validation of treatments inserted from the Today Widget or watches. Treatments with values of zero are now ignored. (Miguel)
+
+* ENHANCEMENT: Display battery as unknown when BluCon is not connected. (Miguel)
+
+* ENHANCEMENT: Different delta calculation for speech/watch functionality to work more in sync with the main graph. (Miguel)
+
+* ENHANCEMENT: Added glucose value and time to the confirmation popup when user tries to delete a reading. (Miguel)
+
+* ENHANCEMENT: Nightscout exercise treatments are now displayed as notes in Spike. (Miguel)
+
+* ENHANCEMENT: Improved Spike Follower compatibility for Nightscout sites hosted on Windows servers. (Miguel)
+
+* ENHANCEMENT: Some iPhone X layout improvements. More to come in the next update. (Miguel)
+
+* FIX: Layout issues with the x axis label of the Chart Today Widget on small screen devices. (Miguel)
+
+* FIX: Specific Nightscout treatments like "Pump Site Change", "Profile Switch", etc.. that are added in Spike as notes were being reuploaded overwriting the original ones. This is now fixed! (Miguel)
+
+* FIX: Bug that prevented the "Resize On Out Of Bounds" chart setting to work correctly when off. (Miguel)
+
+* FIX: Bugs related to sensor age with BluCon transmitters. (Johan)
+
+* FIX: Artifacts for launch images on several device types. (Miguel)
+
+* FIX: As usual, other small bug fixes and improvements. (Miguel)
+
 ## 2.1.1
 
 * FEATURE: Insulin and carb absorption curves! When there's active IOB or COB the user can touch those pills to be presented with a graph showing the respective absorption curve and the exact position the user is on the curve. The user will also be able to see the exact time the insulin and/or carbs will be fully absorbed by the body. Available for both masters and followers. Not available for users that have the "Loop/OpenAPS User" option enabled in Settings -> Treatments. (Miguel)
