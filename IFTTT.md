@@ -96,7 +96,7 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Error message.
     * Value 3: N/A.
 
-* **Glucose Alarms:** Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-urgent-high-triggered, spike-urgent-high-snoozed, spike-high-triggered, spike-high-snoozed, spike-low-triggered, spike-low-snoozed, spike-urgent-low-triggered, and spike-urgent-low-snoozed every time a glucose alarm fires or is snoozed.
+* **Glucose Alarms:** Enabling these options in Spike's settings will trigger the corresponding glucose events: spike-fast-rising-triggered, spike-fast-rising-snoozed, spike-urgent-high-triggered, spike-urgent-high-snoozed, spike-high-triggered, spike-high-snoozed, spike-fast-drop-triggered, spike-fast-drop-snoozed, spike-low-triggered, spike-low-snoozed, spike-urgent-low-triggered, and spike-urgent-low-snoozed every time a glucose alarm fires or is snoozed.
 
   * **Firing:**</br>
     * Value 1: Title of the alarm.
