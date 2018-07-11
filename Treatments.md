@@ -116,6 +116,6 @@ Adding, deleting or editing treatments can also trigger IFTTT applets. The same 
 ## Followers
 Followers can see all master's treatments, either by following through a Nightscout site or Spike to Spike mode if both phones are connected to the same WiFi network.
 
-Followers will only be able to see the master's treatments. They won't be able to add, delete, edit or move treatments. The master's IOB and COB will also be displayed on the follower's phone. For the IOB and COB values to match between a master and a follower, the DIA and carb absorption values must be the same on the master's phone and his/her Nightscout profile http(s)://mynightscoutsite.com/profile
+The master's IOB and COB will also be displayed on the follower's phone. 
 
 All sync options like having real time IOB and COB on the Today Widget, Apple/Pebble Watch, etc. are available to followers as well. 
