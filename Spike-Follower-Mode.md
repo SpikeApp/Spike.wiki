@@ -48,7 +48,16 @@ Final step is to open your inbox, find the e-mail GitHub just sent you, open it 
 
 Navigate to the following URL: https://github.com/nightscout/cgm-remote-monitor
 
-Scroll down until you see the purple button that says "Deploy to Heroku" and click on it.
+On the upper right corner click the "Fork" button.
+
+[[https://spike-app.com/wiki/images/follower/23.jpg]]
+
+
+Wait a few seconds to allow Nightscout's code base to be copied to your GitHub account.
+
+[[https://spike-app.com/wiki/images/follower/24.jpg]]
+
+Now scroll down until you see the purple button that says "Deploy to Heroku" and click on it.
 
 [[https://spike-app.com/wiki/images/follower/07.jpg]]
 
