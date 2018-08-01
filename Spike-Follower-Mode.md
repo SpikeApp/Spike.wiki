@@ -99,7 +99,7 @@ After you're done configuring your profile scroll to the bottom and click "Authe
 
 We're almost done... Remove the /profile part on the URL displayed on the upper bar of your browser and press ENTER. You will be redirected to your Nightscout site. It's still empty, we will work on that next. But first, enable some plugins as described in the image below.
 
-[[https://spike-app.com/wiki/images/follower/19.jpg]]
+[[https://spike-app.com/wiki/images/follower/19a.jpg]]
 
 We're done with Nightscout. Be sure to write down your URL and your API Secret and keep them in a safe place for future reference. We will also need them for the final steps that I will describe next.
 
