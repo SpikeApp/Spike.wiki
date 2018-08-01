@@ -117,7 +117,7 @@ There's also a few optional settings that you might want to use:
 
 1) Upload Battery Info: This option will make Spike upload your phone and transmitter battery info to Nightscout. You will be able to visualise your phone battery levels on your Nightscout. You will not be able to visualise your transmitter battery levels on Nightscout but your followers will.
 
-2) Upload Optimal Calibration Conditions: Available since Spike version 2.2.2. Every time Spike notifies you that optimal conditions to calibrate have been met it will also upload a note treatment to Nightscout and your followers and caregivers will be able to know. This option is useful for toddlers so their parents can be notified when it's time to perform a calibration on the child's phone.
+2) Upload Optimal Calibration Conditions: Available since Spike version 2.2.2. Every time Spike notifies you that optimal conditions to calibrate have been met it will also upload a note to Nightscout and your followers and caregivers will be able to know. This option is useful for toddlers so their parents can be notified when it's time to perform a calibration on the child's phone.
 
 3) Sync On Wi-Fi Only: If you're just using Nightscout for reports and backup data, this option will make Spike only upload data when you're on Wi-Fi. This can save battery life when you're on the run. If you're using Nightscout to sync values to followers this option should always be disabled.
 
