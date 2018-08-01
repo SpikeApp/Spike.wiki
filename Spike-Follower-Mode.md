@@ -54,7 +54,7 @@ Scroll down until you see the purple button that says "Deploy to Heroku" and cli
 
 You will be presented with the following screen. Follow the tips. Don't forget to write down your API Secret in a note or a safe place, you'll need it later.
 
-[[https://spike-app.com/wiki/images/follower/08.jpg]]
+[[https://spike-app.com/wiki/images/follower/08a.jpg]]
 
 Choose your unit and plugins that you want to enable. Nightscout allows you to enable a vast amount of plugins. The most relevant ones for Spike users are: "careportal basal bwp iob cob sage delta direction upbat timeago devicestatus ar2 simplealarms profile boluscalc food rawbg basal"
 
