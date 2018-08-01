@@ -94,7 +94,7 @@ Click the button that says "View" and you will be redirected to your Nightscout 
 
 ## Configure Nightscout
 
-As soon as you visit your Nightscout site you'll be presented with a message telling you to configure your profile. Click "close" and you will be taken to your profile page.
+As soon as you visit your Nightscout site you'll be presented with a message telling you to configure your profile. Click "Close" and you will be taken to your profile page.
 
 [[https://spike-app.com/wiki/images/follower/16.jpg]]
 
@@ -102,7 +102,7 @@ You will now need to at least configure your timezone (don't leave it as UTC, se
 
 [[https://spike-app.com/wiki/images/follower/17.jpg]]
 
-After you're done configuring your profile scroll to the bottom and click "Authenticate" and insert your API Secret (password). After you inserted your API Secret just click "Save".
+After you're done configuring your profile scroll to the bottom and click "Authenticate" and insert your API Secret (password). Afterwards just click "Save".
 
 [[https://spike-app.com/wiki/images/follower/18.jpg]]
 
