@@ -34,7 +34,7 @@ Head over to https://github.com and fill in the form to create a GitHub account.
 
 [[https://spike-app.com/wiki/images/follower/04.jpg]]
 
-On the next screen, select the following settings and click continue.
+On the next screen, select the following settings and click "Continue".
 
 [[https://spike-app.com/wiki/images/follower/05.jpg]]
 
