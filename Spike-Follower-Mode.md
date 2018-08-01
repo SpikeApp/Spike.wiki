@@ -128,7 +128,7 @@ There's also a few optional settings that you might want to use:
 
 2) Upload Optimal Calibration Conditions: Available since Spike version 2.2.2. Every time Spike notifies you that optimal conditions to calibrate have been met it will also upload a note to Nightscout and your followers and caregivers will be able to know. This option is useful for toddlers so their parents can be notified when it's time to perform a calibration on the child's phone.
 
-3) Sync On Wi-Fi Only: If you're just using Nightscout for reports and backup data, this option will make Spike only upload data when you're on Wi-Fi. This can save battery life when you're on the run. If you're using Nightscout to sync values to followers this option should always be disabled.
+3) Sync On Wi-Fi Only: If you're just using Nightscout for reports and to backup your data, this option will make Spike only upload data when you're on Wi-Fi. This can save battery life when you're on the run. If you're using Nightscout to sync values to followers this option should always be disabled.
 
 If you now visit your Nightscout URL using a browser you should see your glucose values (and treatments) on Nightscout's main graph.
 
