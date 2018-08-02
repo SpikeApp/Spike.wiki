@@ -42,7 +42,7 @@ On the last screen, just click "skip this step".
 
 [[https://spike-app.com/wiki/images/follower/06.jpg]]
 
-Final step is to open your inbox, find the e-mail GitHub just sent you, open it and click the enclosed link to verify your account. We're done here.
+Final step is to open your inbox, find the email GitHub just sent you, open it and click the enclosed link to verify your account. We're done here.
 
 ## Deploy Nightscout to your Heroku
 
@@ -76,7 +76,7 @@ Keep scrolling and follow the tips shown on the next images.
 [[https://spike-app.com/wiki/images/follower/09.jpg]]
 [[https://spike-app.com/wiki/images/follower/10.jpg]]
 
-No need to set up maker keys. Just scroll all the way down and click Deploy App.
+No need to set up maker keys. Just scroll all the way down and click "Deploy app".
 
 [[https://spike-app.com/wiki/images/follower/13.jpg]]
 
@@ -84,7 +84,7 @@ After a minute or so Heroku will ask you for your credit cards details. Don't wo
 
 [[https://spike-app.com/wiki/images/follower/14.jpg]]
 
-After a few minutes you should see a screen saying your Nightscout instance has been successfully deployed to your Heroku. If it shows an error just click Deploy App again, that tends to fix the issue.
+After a few minutes you should see a screen saying your Nightscout instance has been successfully deployed to your Heroku. If it shows an error just click "Deploy app" again, that tends to fix the issue.
 
 [[https://spike-app.com/wiki/images/follower/15.jpg]]
 
