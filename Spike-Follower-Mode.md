@@ -4,7 +4,7 @@ Spike followers will have access to most of the features available to masters, l
 
 In order to set Spike in follower mode the user first needs to set up a Nightscout site. The process can be a bit daunting for beginners but just follow this tutorial and you'll be running a Nightscout site in less than 20 minutes.
 
-Setting up a Nightscout site also brings many other advantages to Spike users, like full feature reports that the user can print and take to his/her doctor appointments.
+Setting up a Nightscout site also brings many other advantages to Spike users, like full feature reports that can be printed and taken to doctor appointments.
 
 Note: Please follow this tutorial using a browser on a computer. Don't try to do it using your phone.
 
