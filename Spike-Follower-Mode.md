@@ -61,7 +61,9 @@ Now scroll down until you see the purple button that says "Deploy to Heroku" and
 
 [[https://spike-app.com/wiki/images/follower/07.jpg]]
 
-You will be presented with the following screen. Follow the tips. Don't forget to write down your API Secret in a note or a safe place, you'll need it later. NOTE: Your API Secret needs to be 12 characters or longer!
+You will be presented with the following screen. Follow the tips. Don't forget to write down your API Secret in a note or a safe place, you'll need it later. 
+
+NOTE: Your API Secret needs to be 12 characters or longer!
 
 [[https://spike-app.com/wiki/images/follower/08b.jpg]]
 
