@@ -67,7 +67,7 @@ NOTE: Your API Secret needs to be 12 characters or longer!
 
 [[https://spike-app.com/wiki/images/follower/08b.jpg]]
 
-Choose your unit and plugins that you want to enable. Nightscout allows you to enable a vast amount of plugins. The most relevant ones for Spike users are: "careportal basal iob cob sage ar2 boluscalc food rawbg"
+Choose your unit and plugins that you want to enable. Nightscout allows you to enable a vast amount of plugins. The most relevant ones for Spike users are: "careportal basal iob cob sage boluscalc food rawbg"
 
 Copy/paste everything inside the quotes (but don't include them) and paste it into the enable field (spaces between plugin names is required). If you want to add more plugins just write them in the enable field with spaces between them. Here' a list of plugins available in Nightscout: https://github.com/nightscout/cgm-remote-monitor#plugins
 
