@@ -40,7 +40,7 @@ Now let iMazing perform the backup. Depending on the amount of overall data you 
 
 [[https://spike-app.com/wiki/images/migration/iMazing08.jpg]]
 
-After the backup is finished just click "Close Window" and then close iMazing completely, we don't need it anymore. You can also uninstall it if you want.
+After the backup is finished just click "Close Window" and then close iMazing completely, we don't need it anymore. You can also uninstall it if you want. If you're on a Mac you can use the AppCleaner app to uninstall iMazing and the backup you just created so you can save some space on your hard disk drive https://freemacsoft.net/appcleaner/
 
 [[https://spike-app.com/wiki/images/migration/iMazing09.jpg]]
 
