@@ -14,7 +14,7 @@ First install iMazing. If you're on a Mac just drag the iMazing app to your Appl
 
 Now open iMazing and if it asks you to register just press "Later". There's no need to buy iMazing to perform the Spike migration.
 
-[[https://spike-app.com/wiki/images/migration/iMazing02.jpg]]
+[[https://spike-app.com/wiki/images/migration/iMazing02-a.jpg]]
 
 Connect your phone via USB to your PC, select it on the left menu and go to "Manage Apps".
 
