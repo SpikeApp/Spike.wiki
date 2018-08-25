@@ -44,7 +44,7 @@ After the backup is finished just click "Close Window" and then close iMazing co
 
 [[https://spike-app.com/wiki/images/migration/iMazing09.jpg]]
 
-No navigate to the folder where you asked iMazing to backup Spike's data, in this case Desktop and you will see an .imazingapp file.
+Now navigate to the folder where you asked iMazing to backup Spike's data, in this case Desktop and you will see an .imazingapp file.
 
 [[https://spike-app.com/wiki/images/migration/iMazing10.jpg]]
 
