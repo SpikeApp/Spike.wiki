@@ -52,7 +52,7 @@ Rename the .imazingapp extension to .zip
 
 [[https://spike-app.com/wiki/images/migration/iMazing11.jpg]]
 
-Now extract the zip file and navigate to Container -> Library -> Application Support -> Local Store and email the spike.db file to yourself.
+Now extract the zip file and navigate to Container -> Library -> Application Support -> com-spike-app.spike -> Local Store and email the spike.db file to yourself.
 
 [[https://spike-app.com/wiki/images/migration/iMazing12.jpg]]
 
