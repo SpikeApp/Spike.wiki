@@ -53,6 +53,7 @@ Rename the .imazingapp extension to .zip
 If you can't see file extensions on your PC please follow these links to learn how to enable them:
 
 Windows: https://www.howtogeek.com/205086/beginner-how-to-make-windows-show-file-extensions/
+
 Mac: http://www.idownloadblog.com/2014/10/29/how-to-show-or-hide-filename-extensions-in-os-x-yosemite/
 
 [[https://spike-app.com/wiki/images/migration/iMazing11.jpg]]
