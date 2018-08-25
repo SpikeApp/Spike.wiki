@@ -60,7 +60,7 @@ You can now safely delete (uninstall) the Spike TestFlight app from your phone a
 
 Before you restore the database please open the Spike App Center version, accept all initial popups and leave the app opened.
 
-Now that you've e-mailed yourself the old Spike database, open the e-mail directly on your phone, using the Mail app.
+Now that you've e-mailed yourself the old Spike database, open the e-mail directly on your phone using the Mail app.
 
 [[https://spike-app.com/wiki/images/migration/iMazing13.jpg]]
 
