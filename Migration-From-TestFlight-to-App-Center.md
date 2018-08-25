@@ -4,7 +4,7 @@ Do this **before** you install the new Spike App Center version.
 
 ## Download iMazing
 
-iMazing is a free app compatible with Windows and Mac. It allows the user to extracts data from apps and will be used to get a backup of Spike's TestFlight database so we can later import it into Spike App Center. Please head over to https://imazing.com/download and download/install iMazing on your PC.
+iMazing is a free app compatible with Windows and Mac. It allows the user to extract data from apps and will be used to get a backup of Spike's TestFlight database so we can later import it into Spike App Center. Please head over to https://imazing.com/download and download/install iMazing on your PC.
 
 ## Export Spike's TestFlight Database
 
