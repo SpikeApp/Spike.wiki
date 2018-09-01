@@ -96,7 +96,7 @@ If you're using Spike in master mode (connected to a CGM transmitter) please fol
 
 If you're using MiaoMiao, G4, BlueReader, LimiTTer or Transmitter PL, please go to Spike's Main Menu -> Transmitter and press "Forget" and then "Scan" at the bottom of the screen.
 
-If you're using G5, G6 or BluCon please do:
+If you're using G5, G6 or BluCon:
 
 1. Go to iOS Settings -> Bluetooth press the (i) icon next to your transmitter and the press "Forget".
 2. Soft reset your phone. For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7 & 8, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone X, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
