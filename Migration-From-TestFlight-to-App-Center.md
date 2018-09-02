@@ -94,14 +94,14 @@ For changes to take effect just close Spike from the app switcher and open it ag
 
 If you're using Spike in master mode (connected to a CGM transmitter) please follow these steps. If you're using Spike in follower mode you don't need to follow this part of the tutorial.
 
-If you're using MiaoMiao, G4, BlueReader, LimiTTer or Transmitter PL, please go to Spike's Main Menu -> Transmitter and press "Forget" and then "Scan" at the bottom of the screen.
+If you're using MiaoMiao, G4, BlueReader, LimiTTer or Transmitter PL and your transmitter is not connecting to Spike after you restored the database, please go to Spike's Main Menu -> Transmitter and press "Forget" (if available) and then "Scan" at the bottom of the screen.
 
-If you're using G5, G6 or BluCon:
+If you're using G5, G6 or BluCon and your transmitter is not connecting to Spike after you restored the database:
 
 1. Go to iOS Settings -> Bluetooth press the (i) icon next to your transmitter and the press "Forget".
 2. Soft reset your phone. For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7 & 8, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone X, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
 3. Open Spike, go to the upper right "three dots" menu and press "No Lock". This will prevent your phone from locking the screen.
 4. Keep Spike open without locking your device or navigating to another app. Leave Spike in the foreground.
-5. A few minutes afterwards you'll get a new pairing request. Accept it (be fast, it only appears for a few seconds). If you're using BluCon just be sure to reset it by pressing the small button on the upper side of the transmitter until a red light flashes.
+5. A few minutes afterwards you'll get a new pairing request. Accept it (be fast, it only appears for a few seconds if your transmitter is a Dexcom). If you're using BluCon be sure to reset it by pressing the small button on the upper side of the transmitter until a red light flashes.
 
 All done!
