@@ -1,6 +1,6 @@
 In order to migrate all data (readings, treatments, settings, etc.) from Spike TestFlight to the new Spike Crashlytics please perform the following steps. 
 
-Do this **before** you install the new Spike Crashlytics version. To install the new version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-App-Center
+Do this **before** you install the new Spike Crashlytics version. To install the new version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-Crashlytics
 
 ## Download iMazing
 
@@ -64,7 +64,7 @@ Now extract the zip file and navigate to Container -> Library -> Application Sup
 
 [[https://spike-app.com/wiki/images/migration/iMazing12.jpg]]
 
-You can now safely delete (uninstall) the Spike TestFlight app from your phone and install the Spike Crashlytics app (tutorial here https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-App-Center).
+You can now safely delete (uninstall) the Spike TestFlight app from your phone and install the Spike Crashlytics app (tutorial here https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-Crashlytics).
 
 ## Import Spike's Database into Spike's Crashlytics Version
 
