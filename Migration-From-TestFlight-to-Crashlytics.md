@@ -1,10 +1,10 @@
 In order to migrate all data (readings, treatments, settings, etc.) from Spike TestFlight to the new Spike Crashlytics please perform the following steps. 
 
-Do this **before** you install the new Spike Crashlytics version. To install the new Spike Crashlytics version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-App-Center
+Do this **before** you install the new Spike Crashlytics version. To install the new version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-App-Center
 
 ## Download iMazing
 
-iMazing is a free app compatible with Windows and Mac. It allows the user to extract data from apps and will be used to get a backup of Spike's TestFlight database so we can later import it into Spike Crashlytics. Please head over to https://imazing.com/download and download/install iMazing on your PC (compatible with MAC and Windows).
+iMazing is a free app compatible with Windows and Mac. It allows the user to extract data from apps and will be used to get a backup of Spike's TestFlight database so we can later import it into Spike Crashlytics. Please head over to https://imazing.com/download and download/install iMazing on your PC.
 
 ## Install iMazing
 
@@ -14,7 +14,7 @@ First install iMazing. If you're on a Mac just drag the iMazing app to your Appl
 
 ## Export Spike's TestFlight Database
 
-Now open iMazing and if it asks you to register just press "Later". There's no need to buy iMazing to perform the Spike migration.
+Now open iMazing and if it asks you to register just press "Later". There's no need to buy iMazing to perform Spike's database migration.
 
 [[https://spike-app.com/wiki/images/migration/iMazing02-a.jpg]]
 
