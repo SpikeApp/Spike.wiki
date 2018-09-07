@@ -60,7 +60,7 @@ To solve this just open your iOS Settings and navigate to General -> Profiles & 
 
 All done! You can now return to your home screen and start using Spike. You will not need to trust any more certificates from now on.
 
-You'll notice the new Beta app. That's Crashlytics. You can open it to access all Spike releases in case you want to do updates or downgrades.
+You'll notice a new app called Beta on your home screen. That's Crashlytics. You can open it to access all Spike releases in case you want to do updates or downgrades.
 
 [[https://spike-app.com/wiki/images/crashlytics/installation/14.jpg]]
 
