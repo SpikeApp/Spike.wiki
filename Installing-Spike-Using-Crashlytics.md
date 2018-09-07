@@ -8,7 +8,7 @@ Press the "Let Me In" button.
 
 Safari will open and will present you with a new webpage. You will then have to create a Crashlytics account. This is extremely easy. Just input your name press the "Next" button.
 
-[[https://spike-app.com/wiki/images/crashlytics/installation/02.jpg]]
+[[https://spike-app.com/wiki/images/crashlytics/installation/02a.jpg]]
 
 ## Install Crashlytics
 
