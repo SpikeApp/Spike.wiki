@@ -32,7 +32,7 @@ Crashlytics has now been installed. Press the "Done" button.
 
 [[https://spike-app.com/wiki/images/crashlytics/installation/07.jpg]]
 
-The last step is to allow Crashlytics to use SSL encrypted connections to ensure all data transfer is secured. Just press the "Next" button on the following screen.
+The last step is to allow Crashlytics to use SSL encrypted connections to ensure all data transfer is secure. Just press the "Next" button on the following screen.
 
 [[https://spike-app.com/wiki/images/crashlytics/installation/08.jpg]]
 
