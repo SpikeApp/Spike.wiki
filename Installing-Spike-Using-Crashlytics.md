@@ -52,7 +52,7 @@ You can now minimize Safari and you'll notice on your home screen Spike installi
 
 After Spike finishes installing, if you try to open it you will get the following popup. Don't worry, just press "Cancel" and proceed with the next step.
 
-[[https://spike-app.com/wiki/images/crashlytics/installation/12.jpg]]
+[[https://spike-app.com/wiki/images/crashlytics/installation/12a.jpg]]
 
 To solve this just open your iOS Settings and navigate to General -> Profiles & Device Management -> Select Spike's certificate and press "Trust".
 
