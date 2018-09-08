@@ -1,3 +1,110 @@
+## 2.5.0
+
+* FEATURE: Ability to backup/restore settings or clone settings to another device! Just go to Settings -> Maintenance -> Settings and press backup. Spike will generate and display a QR Code with all your settings encoded and will also give you the option to email the QR Code to yourself or another user. To import settings go to the same screen, press restore and scan the QR Code with your device's camera. Everything else is done automatically. The QR Code and settings are encrypted using the AES 256-bit algorithm and only Spike has the key to decrypt it, making it virtually unbreakable. (Miguel) 
+
+* FEATURE: Ability to backup/restore the entire Spike database to iCloud (this includes settings AND data like past readings, treatments, etc.). User also has the option to enable automatic iCloud backups (daily, weekly and monthly) as well as sending the entire Spike database to his/her e-mail address or to another user's. A previously exported database can also be imported into Spike, just read instructions included in the e-mail you received when you exported the database. Importing databases saved to iCloud can be done directly in Spike and all devices logged into the same iCloud account can share database backups/restores. All these features are available in Settings -> Maintenance -> Database. (Miguel)
+
+* FEATURE: Added Danish, Norwegian, Russian and Swedish translations. Enable them in Settings -> General -> Language. A big thanks to our translators! (Miguel & Translators)
+
+* ENHANCEMENT: Because database can now be sent by e-mail, from now on all passwords like (Nightscout API, Dexcom Share password, etc.) will be encrypted. As soon as you update Spike to this version Spike will automatically encrypt all your existing passwords in the database. (Miguel)
+
+* ENHANCEMENT: Gap Fix is enabled by default for followers and MiaoMiao users. This makes the calendar event on the Watch complication last 10 minutes instead of 5 and works better for followers and MiaoMiao users. (Miguel)
+
+* ENHANCEMENT: Removed iPhone 7/SE transmitter battery drain warning. This issue has been fixed since version 2.2.4. (Miguel)
+
+* ENHANCEMENT: Added alarms snoozed times to the status.json endpoint in Spike's internal HTTP server so 3rd party developers can include them in their watch apps. The goal is for the user to snooze and alarm in Spike and the watch app respects that snooze. Endpoint can be reached at http://127.0.0.1:1979/api/v1/status.json (Miguel)
+
+* ENHANCEMENT: Added count variable to the pebble endpoint in Spike's internal HTTP Server for better integration with 3rd party apps. Endpoint can be reached at http://127.0.0.1:1979/pebble (Miguel) 
+
+* ENHANCEMENT: Lots of optimizations under the hood regarding file and email management. (Miguel)
+
+* ENHANCEMENT: Several enhancements to calibration popups that hopefully will make them more reliable and avoid situations where the calibration was not accepted by Spike. (Miguel)
+
+* ENHANCEMENT: Better handling of raw calculation when plotted to the main chart. (Miguel)
+
+* ENHANCEMENT: Improved G5/G6 disconnection strategy. This should hopefully improve Bluetooth connection when the transmitter is also connected to a receiver. (Johan) 
+
+* FIX: Sensor Start events are now correctly uploaded to Nightscout. (Miguel)
+
+* FIX: Optimal calibration notifications should now fire the default iOS sound and respect the mute switch. Also made improvements and fixes to Optimal Calibration notes uploaded to Nightscout, including not sending repeated notes. (Miguel)
+
+* FIX: Incorrect placement of latest glucose marker on main chart after adding a calibration. Also addresses some wrong scaling of the chart axis. (Miguel)
+
+* FIX: Attempt to fix an issue where not all readings deleted in the Readings Management screen where actually being deleted from the chart and database. (Miguel)
+
+* FIX: Several fixes and enhancements on how Spike handles and saves transmitter's MAC addresses. Should also fix an issue that forces the user to forget and scan MiaoMiao to reconnect it to Spike. (Johan & Miguel) 
+
+* FIX: Attempt to fix an issue that prevented Spike from displaying the latest glucose value in the main chart when brought to the foreground. (Miguel)
+
+* FIX: Several fixes for the main menu. Should not select the wrong buttons anymore. (Miguel)
+
+* FIX: 12h dates are now displayed correctly. (Miguel)
+
+* FIX: Effect and outcome on the +info pill are now converted correctly depending on Spike and Nightscout unit setting. Thanks to Sebastian Holmqvist for reporting this issue. (Miguel)
+
+* FIX: Still some more fixes for not displaying full 24h of data on the main chart for MiaoMiao followers. (Miguel)
+FIX: Fixes an issue where followers, after pressing Login to test Nightscout credentials, would need to restart Spike in order to display Nightscout data. (Miguel)
+
+## 2.2.5
+
+* ENHANCEMENT: Better initial Nightscout readings fetch strategy for followers that might have a master with MiaoMiao and a lot of readings on-demand on their Nightscout site, hence more than 288 readings in a time span of 24h. This will make Spike follower display 24h of data, independently of the amount of readings present in Nightscout. (Miguel)
+
+* ENHANCEMENT: Made some changes to be able to fit a menu button on the History screen as it seemed to be causing confusion to some users. The button is not available for iPhone 4S/5/SE devices due to lack of space, users can still swipe from the left edge of the screen to the right to access the main menu. (Miguel)
+
+* ENHANCEMENT: Some enhancements in the code logic that renders raw values on the main chart for Dexcom users. (Miguel)
+
+* FIX: Fixes an issue with MiaoMiao that would incorrectly display the line on the main chart. (Miguel)
+
+* FIX: A few corrections for Spanish, French and German translations. (Miguel & Translators)
+
+## 2.2.4
+
+* FEATURE: Dexcom G6 support! No 10 day sensor expiration, no transmitter expiration, ability to skip warm-ups, ability to reset transmitter, ability to use refurbished transmitters, etc. G6 is set up in Spike exactly the same way as the G5. G6 still requires calibrations although after the first 2-3 days there's no need to calibrate every day. If the sensor is healthy you can calibrate 1-2 times a week, or even less. Ability to have G6 without calibrations will come in a future update. (Miguel)
+
+* FEATURE: Multilanguage support! Spike is now also available in Portuguese, Spanish, French, Polish, German, Italian and Chinese. More languages coming soon. Many thanks to our translators listed in the Disclaimer screen! <3 Select your desired language in Settings -> General -> Language. (Miguel & Translators)
+
+* FEATURE: Historical data! You will now be able to see historical data by pressing the new History button on the main menu, this feature is only available to masters. Spike can show up to 3 months of past data, day by day. Users that have Spike connected to a Nightscout site will notice that a lot of past treatments are missing when browsing past days, this is due to an obscure bug I found when coding the history feature. This bug has been fixed and all treatments added from now on will appear in the history screen. This bug does not affect users that don't have Spike connected to a Nightscout site and does not affect glucose data, only treatments. Past treatments continue to be available on the user's Nightscout site. (Miguel)
+
+* FEATURE: Ability to plot raw values directly on the main chart. Available only for Dexcom G4, G5 and G6 users. Activate/deactivate this option by pressing on the "Raw" checkmark at the bottom of the graph. Users can also change the color of the raw data by going to Settings -> Chart. (Miguel)
+
+* FEATURE: Ability to skip sensor warm-ups completely without having to manually insert a previous sensor start date/time. Works with all sensors and transmitters brands. Activate this setting in Main Menu -> Sensor -> Advanced. Once activated it will be applied to all future sensors, unless deactivated again. (Miguel)
+
+* FEATURE: Ability to upload a note to Nightscout when optimal conditions for calibration have been met. Useful for caregivers that act as followers. Activate this option in Settings -> Share -> Nightscout. (Miguel)
+
+* ENHANCEMENT: New Bluetooth library for Dexcom G5 and G6 transmitters, done from scratch! Johan put a lot of work and skill into this. Huge huge thanks to Johan for the outstanding work! This new library may overcome the premature G5 transmitter battery drain on some iPhone 7/SE but we need more user feedback to make sure. It should also make BT connections a bit more stable. (Johan)
+
+* ENHANCEMENT: A lot of changes where made under the hood to make Spike better, especially in the way it handles new readings arriving from the transmitter and propagating them to different services inside the app for further processing. (Johan).
+
+* ENHANCEMENT: Ability to select a custom battery level when adding "Transmitter Low Battery" alarms. Defaults: G6 -> 290 (Voltage A), G5 -> 300 (Voltage A), G4 -> 210, MiaoMiao -> 30, BlueReader/TransmitterPL/Limitter -> 20. This option is not available for BluCon users because BluCon doesn't report battery levels, it reports either 100% (OK) or less than 5% (about to die). With BluCon the alarm will always trigger when battery goes below 5%. (Miguel) 
+
+* ENHANCEMENT: Ability to only fire the Fast Rise or Fast Drop alarms if glucose is within a low and high glucose threshold defined by the user in Settings -> Alarms -> Fast Rise / Fast Drop. (Miguel)
+
+* ENHANCEMENT: MiaoMiao users can now press the "time ago" pill on the main chart or the "time ago" label on the fullscreen view to request a reading on-demand. (Miguel)
+
+* ENHANCEMENT: Added support for Nightscout Combo Bolus treatments. (Miguel)
+
+* ENHANCEMENT; Added ability to test Nightscout credentials when in follower mode. Settings -> General -> Data Collection -> Login. (Miguel)
+
+* ENHANCEMENT: All dates and times displayed in Spike like sensor start time, etc. should now respect the user's locale. Same with all date/time selector components. (Miguel)
+
+* ENHANCEMENT: Added Siri sounds for Fast Drop/Rise alarms. (Miguel)
+
+* ENHANCEMENT: Added Spike's logo to main menu. (Miguel)
+
+* ENHANCEMENT: Main chart is now fixed size as default for new installations. (Miguel)
+
+* ENHANCEMENT: Several small layout adjustments overall. (Miguel)
+
+* REGRESSION: Removed raw values for Libre users on the +info pill until we can make this feature work correctly. This only affects Libre users. (Miguel)
+
+* FIX: Workaround for an iOS bug that sometimes prevented the Chart Today Widget from rendering correctly. (Miguel)
+
+* FIX: Small cosmetic fix on the treatment inserter popup. (Miguel)
+
+* FIX: Fix a bug for MiaoMiao users that could make the chart display less than 24h of data at a time. (Miguel)
+
+* FIX: As usual, many other small bug fixes and improvements. (Miguel)
+
 ## 2.2.1
 
 * ENHANCEMENT: Force PayPal donation page to always display in English. (Miguel)
