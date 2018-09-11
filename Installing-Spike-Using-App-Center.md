@@ -70,7 +70,7 @@ Every time a new update is released you will get an email from App Center notify
 
 Be sure to always keep and eye on your email and keep Spike updated. We are constantly releasing improvements and new features.
 
-## Add App Center to Your Home Screen
+## Add App Center to Your Home Screen (Optional)
 
 If you would like to have an icon on your home screen that will take you directly to your App Center account (Control Panel) where you can install, update and downgrade Spike please perform the following steps.
 
