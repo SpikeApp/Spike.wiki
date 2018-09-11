@@ -69,3 +69,29 @@ All done! You can now return to your home screen and start using Spike. You will
 Every time a new update is released you will get an email from App Center notifying you. Just open the email, login to your App Center account and update Spike. 
 
 Be sure to always keep and eye on your email and keep Spike updated. We are constantly releasing improvements and new features.
+
+## Add App Center to Your Home Screen
+
+If you would like to have an icon on your home screen that will take you directly to your App Center account (Control Panel) where you can install, update and downgrade Spike please perform the following steps.
+
+Open Safari on your device and navigate to the following URL: https://install.appcenter.ms/apps
+
+[[https://spike-app.com/wiki/images/installation/installation16.jpg]]
+
+After the page is fully loaded press the share button at the bottom.
+
+[[https://spike-app.com/wiki/images/installation/installation17.jpg]]
+
+Now press "Add to Home Screen". You might need to scroll to the left to find this option.
+
+[[https://spike-app.com/wiki/images/installation/installation18.jpg]]
+
+Next just click "Add". This will add a shortcut to your home screen.
+
+[[https://spike-app.com/wiki/images/installation/installation19.jpg]]
+
+Afterwards you will find a new icon on your home screen. Pressing that icon will take you directly to your App Center Control Panel where you can see all available Spike releases.
+
+[[https://spike-app.com/wiki/images/installation/installation20.jpg]]
+
+From now on, every time we release a new update you will receive an email from App Center. You can open the email and press install or you can just go to your newly created App Center icon on your home screen and install from there.
