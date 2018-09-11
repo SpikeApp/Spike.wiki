@@ -82,7 +82,7 @@ After the page is fully loaded press the share button at the bottom.
 
 [[https://spike-app.com/wiki/images/installation/installation17.jpg]]
 
-Now press "Add to Home Screen". You might need to scroll to the left to find this option.
+Now press "Add to Home Screen". You might need to swipe to the left to find this option.
 
 [[https://spike-app.com/wiki/images/installation/installation18.jpg]]
 
