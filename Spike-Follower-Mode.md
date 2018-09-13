@@ -2,6 +2,8 @@ Spike allows users to follow other users by using a Nightscout site that acts as
 
 Spike followers will have access to most of the features available to masters, like settings alarms, sharing glucose values to a watch, viewing and adding treatments, etc.
 
+## Set Up Nightscout
+
 In order to set Spike in follower mode the user first needs to set up a Nightscout site. The process can be a bit daunting for beginners but just follow this tutorial and you'll be running a Nightscout site in less than 20 minutes.
 
 Setting up a Nightscout site also brings many other advantages to Spike users, like full feature reports that can be printed and taken to doctor appointments.
