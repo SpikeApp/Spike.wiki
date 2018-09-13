@@ -1,6 +1,6 @@
 In order to migrate all data (readings, treatments, settings, etc.) from Spike TestFlight to the new Spike App Center please perform the following steps. 
 
-Do this **before** you install the new Spike App Center version. To install the new version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-Crashlytics
+Do this **before** you install the new Spike App Center version. To install the new version please follow this tutorial https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-App-Center
 
 ## Download iMazing
 
