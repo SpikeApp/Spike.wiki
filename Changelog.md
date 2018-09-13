@@ -1,3 +1,10 @@
+## 2.5.1
+* FEATURE: Added Dutch language. (Translators)
+
+* ENHANCEMENTS: Some enhancements to several languages. (Translators)
+
+* FIX: Coded a workaround for Loop authentication. Some users were not able to connect Loop to Spike's internal Dexcom Share server. This workaround makes everything work as expected. (Miguel)
+
 ## 2.5.0
 
 * FEATURE: Ability to backup/restore settings or clone settings to another device! Just go to Settings -> Maintenance -> Settings and press backup. Spike will generate and display a QR Code with all your settings encoded and will also give you the option to email the QR Code to yourself or another user. To import settings go to the same screen, press restore and scan the QR Code with your device's camera. Everything else is done automatically. The QR Code and settings are encrypted using the AES 256-bit algorithm and only Spike has the key to decrypt it, making it virtually unbreakable. (Miguel) 
