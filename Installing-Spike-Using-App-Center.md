@@ -1,4 +1,4 @@
-**NOTE: Some users on iOS 12 experience issues when trying to create an account in App Center or downloading Spike. If you're experiencing issues please do the following: Go to iOS Settings, Safari and press the "Clear History and Website Data", scroll down and go to the "Advanced" tab and enable the "Javascript" option. If that doesn't fix it go back to Safari settings and enable the "Block All Cookies" option. After you have created your account and installed Spike you can disable the "Block All Cookies" option again.**
+**NOTE: Some users on iOS 12 experience issues when trying to create an account in App Center or downloading Spike. If you're experiencing issues please do the following: Go to iOS Settings, Safari and press the "Clear History and Website Data", scroll down and go to the "Advanced" tab and enable the "Javascript" option. If that doesn't fix it go back to Safari settings and enable the "Block All Cookies" option and immediately disable it again.**
 
 After requesting your invitation please open the e-mail sent to you by App Center. Do this directly on your device.
 
