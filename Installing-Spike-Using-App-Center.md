@@ -12,7 +12,7 @@ Safari will open and will present you with a new webpage. You will then have to 
 
 [[https://spike-app.com/wiki/images/installation/installation02a.jpg]]
 
-Write your email address and choose a username and password. Afterwards press the "Create account" button. ** YOU NEED TO USE THE SAME E-MAIL ADDRESS THAT YOU USED TO REQUEST YOUR INVITATION**
+Write your email address and choose a username and password. Afterwards press the "Create account" button. **YOU NEED TO USE THE SAME E-MAIL ADDRESS WHERE YOUR INVITATION WAS DELIVERED**
 
 [[https://spike-app.com/wiki/images/installation/installation03a.jpg]]
 
