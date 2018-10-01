@@ -87,3 +87,7 @@ Lets go through all available settings in the bolus calculator.
 * **Instructions (32):** Pressing the INSTRUCTIONS button will open Safari and will take you to this WiKi.
 
 [[https://spike-app.com/wiki/images/boluscalculator/11.jpg]] 
+
+## Displaying Your BG Target On The Chart
+
+Since the introduction of the bolus calculator users that set a BG target on their profile settings will now see an additional line on the main chart. If the user has multiple profiles the line will display the BG Target for the current active profile. The line can be enabled/disabled in settings -> chart and there's also an additional option to change the color. 
