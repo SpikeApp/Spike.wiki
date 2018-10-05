@@ -10,3 +10,5 @@
 **Management**
 
 * [Treatments](https://github.com/SpikeApp/Spike/wiki/Treatments)
+* [Bolus Calculator](https://github.com/SpikeApp/Spike/wiki/Bolus-Calculator)
+* [Food Manager](https://github.com/SpikeApp/Spike/wiki/Food-Manager)
