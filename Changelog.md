@@ -1,3 +1,9 @@
+## 3.0.1
+
+* FIX: Addresses an issue that made Spike crash on some devices. Sorry about that! (Miguel)
+
+* FIX: Fixes an issue that might prevent Spike from getting the correct profile on some timezones. (Miguel)
+
 ## 3.0.0
 
 * FEATURE: Bolus Calculator! Spike now comes bundled with a bolus calculator with the following features: (Miguel)
