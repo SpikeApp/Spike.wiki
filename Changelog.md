@@ -1,3 +1,9 @@
+## 3.0.2
+
+* ENHANCEMENT: Optimizations to the IOB algorithm that will slightly increase overall battery life.
+
+* FIX: One more small fix for the logic behind selecting the current active profile in specific timezones.
+
 ## 3.0.1
 
 * FIX: Addresses an issue that made Spike crash on some devices. Sorry about that! (Miguel)
