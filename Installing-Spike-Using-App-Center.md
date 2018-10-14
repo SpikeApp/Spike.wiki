@@ -2,7 +2,7 @@
 
 After requesting your invitation please open the e-mail sent to you by App Center. Do this directly on your device.
 
-Press the "View app" button.
+Press the "Sign up" button.
 
 [[https://spike-app.com/wiki/images/installation/installation01b.jpg]]
 
