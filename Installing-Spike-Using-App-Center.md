@@ -4,7 +4,7 @@ After requesting your invitation please open the e-mail sent to you by App Cente
 
 Press the "Sign up" button.
 
-[[https://spike-app.com/wiki/images/installation/installation01b.jpg]]
+[[https://spike-app.com/wiki/images/installation/installation01c.jpg]]
 
 ## Create an App Center Account
 
