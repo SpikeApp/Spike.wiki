@@ -123,3 +123,7 @@ And you'll also have access to a new OpenAPS pill on the upper left side of the 
 [[https://spike-app.com/wiki/images/nightscoutpredictions/09.jpg]]
 
 A side effect of uploading glucose predictions to Nightscout is that Spike will also upload IOB and COB values so even if the user uses the oref0 IOB/COB algorithm (Settings > Treatments > Profile), IOB/COB values in Nightscout will stay in sync with Spike. Nightscout will stop doing IOB/COB calculations, instead it will rely on values uploaded by Spike master.
+
+## Acknowledgements
+
+Special thanks to my friends from the OpenAPS project (Dana Lewis & Scott Leibrand) for the original oref0 algorithm code and for answering my questions when I was porting their code into Spike. <3
