@@ -68,6 +68,8 @@ As stated above, Spike supports up to 4 prediction curves.
 * **UAG (UnAnnounced Glucose):** The default color is grey and can be changed by going to Settings > Chart > Colors > BG UAG Predictions. 
 * **ZT (Zero Temp):** The default color is light blue and can be changed by going to Settings > Chart > Colors > BG ZT Predictions. This setting is only available to OpenAPS users that have the Loop/OpenAPS User option enabled in Settings > Treatments.
 
+[[https://spike-app.com/wiki/images/spikepredictions/03.jpg]]
+
 ## Integration
 
 Although Spike is capable of showing multiple prediction curves simultaneously (IOB, COB, UAG & ZT), it will constantly perform calculations to determine the most relevant prediction curve at that point in time and will apply a purple color to it. Calculations to determine the default prediction line are done every time a new BG reading arrives to Spike and/or a new treatment is added which means the default prediction curve chosen by Spike can change regularly. This default prediction curve is the one used to determine the final predicted blood glucose displayed in the following services:
