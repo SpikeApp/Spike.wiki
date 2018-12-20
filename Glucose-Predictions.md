@@ -23,7 +23,9 @@ Once predictions have been turned on the user will be presented with a few more 
 
 ## Understanding Predictions
 
-As stated earlier, Spike can display up to 4 prediction curves simultaneously. Lets go through each one of them:
+As stated earlier, Spike can display up to 4 prediction curves simultaneously. A curve is only visible on screen if it adds relevance to the context. For example, the COB curve will only display is there's active COB at that moment in time. 
+
+Lets go through each one of those curves:
 
 * **IOB (Insulin On Board):** This is a predicted BG curve that is based on insulin only. If no insulin (IOB) is present, this predicted BG curve will only take into account the current BG trend and things like "BG momentum". When insulin is present, this predicted BG curve represents how BG **SHOULD** behave based on insulin activity alone. The keyword here is **"SHOULD"** because Spike is relying on mathematical models to predict the future. Because the human body is ever changing, Spike recalculates predictions every time it receives new data (a reading from the transmitter, a treatment input from the user, etc.) which means predictions are also be ever changing.
 * **COB (Carbs On Board):** Uses carbs and insulin (if available) together in predicting the BG curve.\n\nThis prediction line will show an S-curve shape immediately after entering carbs that starts out flat (in line with current BG trends) and then rises sharply after about an hour before flattening out. A typical meal absorption time of about 3 hours is assumed which is then adjusted over time as Spike gradually relies more on actual observed carb absorption data (carb absorption is determined by looking at how BG trend is behaving over time). The COB predictive curve can only go so far in its prediction of BGs because it is limited to the carbs entered, unlike the UAG curve.\n\nCOB predicts how BG **SHOULD** behave in the presence of carbs and/or insulin.
@@ -33,6 +35,8 @@ As stated earlier, Spike can display up to 4 prediction curves simultaneously. L
 Spike will constantly analyze all available prediction curves and  will mark the default one (the one it considers the most relevant at any moment in time) with a purple color. The default prediction curve is the one used to determine the predicted BG value that appears on the prediction pill, fullscreen view, Today Widget, Apple Watch complication and app. The default curve is also the one displayed when activating the _"Single Prediction Curve"_ setting.
 
 On the chart screen's header, when the _"Single Prediction Curve"_ setting is disabled and Spike is displaying multiple prediction curves simultaneously, a small legend will be visible indicating which curves are being displayed on the chart as well as their respective name and color. Pressing a prediction curve name will show a popup to the user explaining what the curve represents.
+
+[[https://spike-app.com/wiki/images/spikepredictions/01.jpg]]
 
 ## Additional Information
 
