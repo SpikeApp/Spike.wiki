@@ -134,4 +134,4 @@ A side effect of uploading glucose predictions to Nightscout is that Spike will 
 
 ## Acknowledgements
 
-Special thanks to my friends from the OpenAPS project (Dana Lewis & Scott Leibrand) for the original oref0 algorithm code and for answering my questions when I was porting their code into Spike. <3
+Special thanks to my friends from the OpenAPS project (Dana Lewis & Scott Leibrand) for the original oref0 algorithm code and for their guidance. <3
