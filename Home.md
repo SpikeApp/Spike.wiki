@@ -1,1 +1,1 @@
-Spike Wiki!
+## Please select a topic from the right menu.
