@@ -4,6 +4,10 @@ Predictions are available to masters, followers and Loop/OpenAPS users ("Loop/Op
 
 Although part of the oref0 algorithm is now available in Spike, Loop/OpenAPS users still need to have the "Loop/UserAPS User" setting enabled. This will make Spike fetch IOB/COB and predictions directly from Nightscout and is needed because Spike does not account for basals (yet). So, if you're a Loop/OpenAPS user make sure you turn on the Loop/OpenAPS setting in Settings > Treatments to make sure Spike stays in sync with your APS (using Nightscout as a proxy).
 
+## Important Note
+
+It's important to have in mind that if Spike tells you that your predicted BG in 2h is 100mg/dL it does **NOT** mean that in 2h time your BG is going to be 100mg/dL... it means that **IF** current conditions are maintained (how much your BG is currently going up/down, how much IOB/COB you have, etc), then your BG **SHOULD** be 100mg/dL in 2h time (as long as DIA, ISF, I:C, etc. are correctly inserted in Spike). Note the **IF**, it's subtle BUT VERY IMPORTANT. Predictions are ever changing, that's why every time you get a new reading from the transmitter or insert a new treatment, Spike recalculates them. 
+
 ## Configuration
 
 Before using predictions, some settings can/should be configured. 
