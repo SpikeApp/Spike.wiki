@@ -10,5 +10,8 @@
 **Management**
 
 * [Treatments](https://github.com/SpikeApp/Spike/wiki/Treatments)
+* [Glucose Predictions](https://github.com/SpikeApp/Spike/wiki/Glucose-Predictions)
+* [IOB/COB Algorithms](https://github.com/SpikeApp/Spike/wiki/IOB-COB-Algorithms)
+* [IOB/COB Absorption Curves](https://github.com/SpikeApp/Spike/wiki/IOB-COB-Absorption-Curves)
 * [Bolus Calculator](https://github.com/SpikeApp/Spike/wiki/Bolus-Calculator)
 * [Food Manager](https://github.com/SpikeApp/Spike/wiki/Food-Manager)
