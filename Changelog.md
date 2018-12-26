@@ -1,3 +1,78 @@
+## 3.5.0
+
+* FEATURE: Glucose predictions are here! (Miguel)
+1) Spike now incorporates a heavily modified and optimized version of the oref0 (OpenAPS) algorithm bringing the power of Artificial Pancreas Systems to the end user.
+2) Users now have access to glucose predictions of up to 4h using a single prediction curve or multiple prediction curves (IOB, COB, UAG and ZT).
+3) Available prediction curves:
+- IOB: This is a predicted BG curve that is based on insulin only. If no IOB is present, this predicted BG curve will only take into account the current BG trend and things like "BG momentum".
+- COB: Uses carbs and insulin (if available) together in predicting the BG curve.
+- UAG: Spike is able to automatically detect "floating carbs" (unlogged carbs or glucose output originating from stress, adrenaline, etc.) and use it along insulin (if available) together in predicting the BG curve. This means that even if you eat carbs and don't log them, Spike will still be able to automatically detect them and account for them when calculating predictions.
+- ZT: Prediction BG curve representing a scenario when a zero temp is given (zero basal insulin). ZT predicts how BG SHOULD behave in the absence of basal insulin.
+4) New prediction pill available in the chart screen that provides a plethora of new information to the user:
+- Time until glucose reaches the user's high/low threshold.
+- Treatments outcome: Final BG outcome of all active insulin/carbs treatments. This is the same outcome given by the Bolus Calculator. 
+- BG velocity per minute.
+- Several prediction settings like enable/disable, duration, include/exclude IOB/COB, etc.
+- Extra information like deviation, BG impact, eventual BG, etc.
+5) Some of the colors used to display the prediction curves can be changed in Settings > Chart.
+6) Predictions are also available in the fullscreen view, today widget, apple watch complication and apple watch dedicated app.
+7) Ability to upload predictions to Nightscout and visualize them directly from the browser. 
+8) Predictions are available to masters and followers as well as Loop/OpenAPS Users that have the "Loop/OpenAPS User" option enabled in Settings > Treatments (please continue to have this option enabled).
+9) Much, much more! Please read the WiKi here: https://github.com/SpikeApp/Spike/wiki/Glucose-Predictions
+
+* FEATURE: New IOB & COB algorithms! Spike can now use exponential insulin curves as well as the OpenAPS (oref0) COB algorithm. (Miguel).
+1) Users can still choose between the current IOB/COB algorithm (ported from Nightscout) or the new (more precise) oref0 IOB/COB algorithm. Head over to Settings > Treatments > Profile to choose. The OpenAPS (oref0) algorithm is highly recommended due to improved accuracy.
+2) The new IOB algorithm supports bilinear and exponential curves. Exponential curves are MUCH more precise and VERY close to the same insulin curves observed in trials.
+3) When using the exponential curve the user can customize the DIA and PEAK time of the insulin, meaning it can fully customize the insulin curve to his/her desire. Customization is done in real time while Spike draws the insulin curve based on the user's DIA and PEAK for a realistic visual representation.
+4) When using the exponential curve Spike now comes bundled with some predefined presets for Apidra, Humalog, Novolog, Novorapid, etc. Both for adults and children. Choose your preset and Spike will automatically draw your insulin curve.
+5) Please read a detailed explanation of the new IOB algorithm and the benefits of the new insulin curves in Settings > Treatments > Profile > Algorithm > Show Details.
+6) The new COB algorithm (heavily modified oref0) now analyzes in real time glucose trends to determine how much carbs have been absorbed. Instead of assuming a linear absorption model like the Nightscout algorithm, the new COB algorithm is intelligent enough to determine how much carbs have been absorbed by constantly analyzing the glucose trend in real time.
+7) More info available in the new IOB/COB wiki available here: https://github.com/SpikeApp/Spike/wiki/IOB-COB-Algorithms
+
+* FEATURE: Due to the increased complexity of the new IOB/COB algorithm as well as glucose predictions and in order to avoid constant mathematical calculations that would decrease battery life, a new (from scratch) intelligent cache system has been coded so calculations are only done once and then cached and ready to be sent to all the different services inside Spike. Caches are also saved in Spike's internal database so they can survive app/system restarts. They can be cleared by going to Settings > Maintenance > Internal Cache > Clear although there should be no need to do it as Spike creates and clears caches automatically. (Miguel) 
+
+* FEATURE: Completely redesigned insulin absorption curves, the ones available when pressing the IOB/COB pills in the main chart. When pressing the IOB the user now has 2 absorption curves, the IOB one that was already present in previous versions and a new one that represents insulin activity and even tells the user how much insulin is being absorbed per minute as well as how close/far the user is from the insulin peak. New absorption curves wiki here: https://github.com/SpikeApp/Spike/wiki/IOB-COB-Absorption-Curves (Miguel)
+
+* FEATURE: Sensor noise! Spike can now detect sensor noise (clean, light, medium, heavy). To check the current sensor noise just press the +Info pill on the main chart. To check sensor noise of past glucose readings just scroll back to the desired reading and press the +Info pill. Sensor noise is also uploaded to Nightscout and is available to both masters and followers. (Miguel)
+
+* FEATURE: Also added BAGE to the +Info pill. (Miguel)
+
+* FEATURE: Added Turkish Translation. Special thanks to Mustafa Gülcan. 
+
+* ENHANCEMENT: Improved alarm snoozer popup. When an alarm fires the user now has more options to choose from in the alarm snoozer popup as well as a better layout. (Miguel).
+
+* ENHANCEMENT: Some improvements have been made to the connection logic between the dedicated Apple Watch app and the iOS app. (Miguel)
+
+* ENHANCEMENT: For Loop/OpenAPS users, Spike can now display negative values in the IOB pill. Useful for zero-temp (no basal) scenarios. (Miguel)
+
+* ENHANCEMENT: Reverted back the /Pebble endpoint to also display in mmol as it seems some Pebble watch faces don't do the conversion automatically. (Miguel)
+
+* ENHANCEMENT: Upgraded Spike's internal Dexcom Share server to add compatibility with new Loop versions (collector name, manufacturer, fw version, etc. are now also sent to Loop). (Miguel)
+
+* ENHANCEMENT: Added a warning to the readings screen. If by some reason the user has more than 500 readings in the last 24h, Spike will only display the latest 500 readings in order to avoid crashes. (Miguel)
+
+* ENHANCEMENT: Added insulin precision of 0.05U to the Bolus Calculator. Available in Settings > Treatments > Bolus Calculator. (Miguel)
+
+* ENHANCEMENT: When scanning foods, if Spike only returns one hit it will auto select that food from the search results list to speed up the workflow process. (Miguel)
+
+* ENHANCEMENT: Bolus Calculator popup can now be dismissed when pressing anywhere outside. (Miguel)
+
+* ENHANCEMENT: Improvements to the Russian and Norwegian translations. Special thanks to our beloved translators!
+
+* ENHANCEMENT: Improvements on how the treatments menu and the +info menu are rendered and positioned on small screen devices (eg: iPhone 4s). (Miguel)
+
+* ENHANCEMENT: When pressing a treatment on the chart the approximate BG value recorded at the time the treatment was inserted is now displayed on the popup. (Miguel)
+
+* ENHANCEMENT: Added a button on the Help screen (main menu) that links to all available Spike wikis. (Miguel)
+
+* FIX: Bolus Calculator popup should now display correctly when switching from portrait to landscape and vice-versa. (Miguel)
+
+* FIX: Several small bug fixes in the Bolus Calculator logic to address some bugs reported by users. (Miguel)
+
+* FIX: When using Spike in Italian, languages were not listed correctly in the speech output settings (e.g. instead of Italian, it was Portuguese). (Sascha)
+
+* FIX: Many more small fixes and improvements. Too many to list here. (Miguel)
+
 ## 3.0.2
 
 * ENHANCEMENT: Optimizations to the IOB algorithm that will slightly increase overall battery life.
