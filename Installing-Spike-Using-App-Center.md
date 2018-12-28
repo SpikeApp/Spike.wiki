@@ -58,6 +58,8 @@ You can now minimize safari by pressing the Home button or swiping up if you're 
 
 [[https://spike-app.com/wiki/images/installation/installation13.jpg]]
 
+## Trust Spike's Certificate
+
 After Spike is fully installed, if you try to open it you will get the following message. Just press "Cancel".
 
 [[https://spike-app.com/wiki/images/installation/installation14a.jpg]]
