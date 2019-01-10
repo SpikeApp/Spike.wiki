@@ -5,7 +5,7 @@
 **Integration**
 
 * [IFTTT](https://github.com/SpikeApp/Spike/wiki/IFTTT)
-* [Nightscout](https://github.com/SpikeApp/Spike/wiki/Spike-Follower-Mode)
+* [Nightscout & Follower Mode](https://github.com/SpikeApp/Spike/wiki/Spike-Follower-Mode)
 
 **Management**
 
