@@ -1,12 +1,16 @@
 Since version 2.0.0 Spike now supports the following treatments:
 
-* **Bolus:** Administration of insulin, either by using a pen or a pump. It normally represents a correction done when glucose levels are running high. The bolus treatment is not meant to be used with basal insulins.
+* **Bolus:** Administration of insulin, either by using a pen or a pump. It normally represents a correction done when glucose levels are running high. Spike also supports extended/combo bolus. **The bolus treatment is not meant to be used with basal insulins.**
 * **Carbs:** Ingestion of carbohydrates. Usually done when glucose levels are running low or the user eats a snack.
 * **Meal:** Represents a meal consisting of carbohydrates and an insulin bolus. A meal treatment combines the carb and bolus treatments into one.
 * **BG Check:** A visual representation of the current glucose level measured with a meter. Sometimes the user might want to check blood glucose levels with a meter but doesn't want to calibrate the sensor. This treatment is used to register the measurement in Spike without calibrating the sensor.
 * **Note:** A brief record describing a specific event like "out for a run", "lunch with friends", etc.
 * **Calibration:** Calibrations are added automatically to the Chart whenever the user calibrates the sensor.
 * **Sensor Start:** Sensor Starts are added automatically to the Chart whenever the user starts a new sensor.
+* **Exercise:** Represents a bout of exercise along with its duration and intensity.
+* **Insulin Cartridge Change:** Useful for having a record and visual representation when changing/adding insulin to the user's pump or reusable pen. If Spike is connected to a Nightscout site, this treatment will be synced with the IAGE pill. A local IAGE pill is also available in Spike by pressing the +Info pill in case the user wants to know, at all times, how old the insulin is.
+* **Pump Site Change:** Useful for having a record and visual representation when changing pump's sites. If Spike is connected to a Nightscout site, this treatment will be synced with the CAGE pill. A local CAGE pill is also available in Spike by pressing the +Info pill in case the user wants to know, at all times, the number of days and hours since the cannula was last changed.
+* **Pump Battery Change:** Useful for having a record and visual representation when changing/charging the pump's battery. If Spike is connected to a Nightscout site, this treatment will be synced with the BAGE pill. A local BAGE pill is also available in Spike by pressing the +Info pill in case the user wants to know, at all times, the last time the pump battery was charged/changed.
 
 All treatments are automatically added to Spike's chart.
 
@@ -62,7 +66,7 @@ After the Workflow Today Widget has been configured with Spike treatments, the u
 
 Unfortunately Workflow doesn't have an alphanumeric keyboard (only numeric) so there's no way to add a custom note on the fly. The user can only have predefined notes on the Today Widget and Apple Watch. Instructions on how to create predefined notes are available in the configuration e-mail sent in Settings -> Treatments (Email Widget/Watch Configurations button).
 
-#### Apple Watch
+#### Apple Watch (Available on iOS11 and WatchOS 4 only)
 
 Apple Watch also uses the Workflow app to insert treatments in the exact same way it's done on the Today Widget. After installing the Workflow app on the device, make sure it's also installed on the Apple Watch (this can be done inside the Watch app on the phone). The Today Widget workflows will be synced to the Apple Watch automatically. It's highly recommended to keep the Workflow app on the Apple Watch dock for easy and quick access.
 
