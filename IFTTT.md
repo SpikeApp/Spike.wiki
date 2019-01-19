@@ -91,6 +91,11 @@ The following “events” are available for Spike/IFTTT. You can create recipes
     * Value 2: Slope arrow.
     * Value 3: Delta.
 
+* **Separate IFTTT Events For Each Glucose Threshold:** Enabling this option in Spike's settings will trigger the spike-bgreading-urgent-high, spike-bgreading-high, spike-bgreading-in-range, spike-bgreading-low and spike-bgreading-urgent-low events every time you receive a new reading from your transmitter and according to the threshold (urgent high, high, in range, low, urgent low) the reading belongs to. This option is only available after enabling "All Glucose Readings". It can be used, among other things, to change the color of smart bulbs depending on your glucose level. 
+    * Value 1: Glucose value.
+    * Value 2: Slope arrow.
+    * Value 3: Delta.
+
 * **Internal HTTP Server Errors:** Enabling this option in Spike's settings will trigger the spike-server-error event every time the internal HTTP server goes offline.
     * Value 1: Title of the alert.
     * Value 2: Error message.
