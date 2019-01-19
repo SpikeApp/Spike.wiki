@@ -130,19 +130,39 @@ There's also a few optional settings that you might want to use:
 
 1) Upload Battery Info: This option will make Spike upload your phone and transmitter battery info to Nightscout. You will be able to visualise your phone battery levels on your Nightscout. You will not be able to visualise your transmitter battery levels on Nightscout but your followers will.
 
-2) Upload Optimal Calibration Conditions: Available since Spike version 2.2.2. Every time Spike notifies you that optimal conditions to calibrate have been met it will also upload a note to Nightscout and your followers and caregivers will be able to know. This option is useful for toddlers so their parents can be notified when it's time to perform a calibration on the child's phone.
+2) Upload Battery Info: This option will make Spike upload your phone and transmitter battery info to Nightscout. You will be able to visualise your phone battery levels on your Nightscout. You will not be able to visualise your transmitter battery levels on Nightscout but your followers will.
 
-3) Sync On Wi-Fi Only: If you're just using Nightscout for reports and/or to backup your data, this option will make Spike only upload data when you're on Wi-Fi. This can save battery life when you're on the run. If you're using Nightscout to sync values to followers this option should always be disabled.
+3) Upload BG Predictions: Available since Spike version 3.5.0. Using the OpenAPS Nightscout plugin Spike is able to display glucose predictions directly on Nightscout's chart. Instructions on how to achieve this are available here: https://github.com/SpikeApp/Spike/wiki/Glucose-Predictions#nightscout-sync
+
+4) Sync On Wi-Fi Only: If you're just using Nightscout for reports and/or to backup your data, this option will make Spike only upload data when you're on Wi-Fi. This can save battery life when you're on the run. If you're using Nightscout to sync values to followers this option should always be disabled.
 
 If you now visit your Nightscout URL using a browser you should see your glucose values (and treatments) on Nightscout's main graph.
 
 If you're only interested in using Nightscout to backup data and have access to reports then you're done here. No need to do anything else. If you want to configure followers then head over to the next step.
 
-## Configure Spike Follower
+## Configure Spike Follower by QR Code
 
-Open Spike on the follower's device, go to main menu -> settings -> general -> data collection and select follower. Input the same Nightscout URL. If you just input the URL the follower will only be able to "see" your data, he/she will not be able to interact with it. If you also input your API Secret the follower will also be able to insert treatments that will be synced to Nightscout and also to the master's device (useful for caregivers). 
+Open Spike on the master's device, go to main menu -> settings -> share -> nightscout and press the "Invite Followers" button.
 
-[[https://spike-app.com/wiki/images/follower/22.jpg]]
+[[https://spike-app.com/wiki/images/follower/25.jpg]]
+
+Spike will ask you if you want to allow the follower to be able to add treatments to the master's phone and Nightscout site. If the answer is yes, you will also be asked if you want to share your current Spike profile (insulins, ISF, I:C, etc.). Sharing your profile will make sure your follower will use your pre-configured insulins when adding treatments and will also see the same glucose predictions as the master.
+
+After answering all questions, a QR Code will be generated. If you have access to the follower's device, you can scan the QR Code directly from the master's screen, otherwise you have the option to send the QR Code to the follower's email address.
+
+[[https://spike-app.com/wiki/images/follower/26.jpg]]
+
+Now, on the follower's Spike, go to main menu -> settings -> general -> data collection and press the "Scan QR Code" button. Using your device's camera scan the master's QR Code (either directly from the master's device or from the follower's email inbox in case the QR Code was sent by email). 
+
+[[https://spike-app.com/wiki/images/follower/27.jpg]]
+
+All set! Spike follower is now fully configured.
+
+## Configure Spike Follower Manually
+
+Open Spike on the follower's device, go to main menu -> settings -> general -> data collection and select follower as mode and Nightscout as service. Input the same Nightscout URL. If you just input the URL the follower will only be able to "see" your data, he/she will not be able to interact with it. If you also input your API Secret the follower will also be able to insert treatments that will be synced to Nightscout and also to the master's device (useful for caregivers). 
+
+[[https://spike-app.com/wiki/images/follower/22a.jpg]]
 
 If you now return to Spike's main chart screen you should see the master's glucose values and treatments. 
 
