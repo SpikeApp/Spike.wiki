@@ -34,7 +34,7 @@ Now choose Spike as the follower app. If your follower is planning on using the 
 
 A QR Code will be generated. If you have access to the follower's device, you can scan the QR Code directly from the master's screen, otherwise you have the option to send the QR Code to the follower's email address.
 
-[[https://spike-app.com/wiki/images/dexcomfollower/04.jpg]]
+[[https://spike-app.com/wiki/images/dexcomfollower/04b.jpg]]
 
 Now, on the follower's Spike, go to main menu -> settings -> general -> data collection and press the "Scan QR Code" button. Using your device's camera scan the master's QR Code (either directly from the master's device or from the follower's email inbox in case the QR Code was sent by email).
 
