@@ -174,6 +174,8 @@ Just like for Pen/MDI users, Pump Basals are rendered at the bottom of Spike's m
 
 [[https://spike-app.com/wiki/images/basals/04.jpg]]
 
+[[https://spike-app.com/wiki/images/basals/05.jpg]]
+
 #### Common Settings
 
 * **Display Basals on Chart:** As the name suggests, this setting will enable/disable the rendering of basals in Spike's main chart. Available in Settings -> Treatments.
