@@ -124,7 +124,7 @@ Select your previously backed up Spike database and press the "Copy" button.
 
 [[https://spike-app.com/wiki/images/ignition/migration/25.jpg]]
 
-Copy your previously backed up Spike database into your newly installed Spike Ignition (Locations -> On My iPhone -> Spike). If by any chance iOS asks you if you want to overwrite your existing database just press "Yes". You're finished!
+Copy your previously backed up Spike database into your newly installed Spike Ignition (Locations -> On My iPhone -> Spike). If by any chance iOS asks you if you want to overwrite your existing database just press "Yes".
 
 [[https://spike-app.com/wiki/images/ignition/migration/26.jpg]]
 
@@ -144,8 +144,16 @@ Spike will open and will ask you if you want to restore the database. Select "Ye
 
 [[https://spike-app.com/wiki/images/ignition/migration/15.jpg]]
 
-After the database is restored Spike will warn you that you need to restart the app. Just press the "Terminate Spike" button and then open Spike once again. You're finished!
+After the database is restored Spike will warn you that you need to restart the app. Just press the "Terminate Spike" button and then open Spike once again.
 
 [[https://spike-app.com/wiki/images/ignition/migration/16.jpg]]
 
 Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan. If that doesn't work, try to turn your Bluetooth off and on. Users that don't have the scan/forget button just restart your phone and all should start working again.
+
+### Soft Reset Your Device
+
+This step is optional but HIGHLY recommended to ensure the migration goes slowly.
+
+After completing all the steps above do a soft-reset on your device to restart iOS.
+
+For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 8/X/Xs/XsMax/Xr, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
