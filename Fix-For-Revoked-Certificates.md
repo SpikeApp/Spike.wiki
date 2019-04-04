@@ -150,3 +150,19 @@ This step is optional but HIGHLY recommended to ensure the migration goes slowly
 After completing all the steps above do a soft-reset on your device to restart iOS.
 
 For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 8/X/Xs/XsMax/Xr, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
+
+### Troubleshooting Dexcom
+
+If your newly installed Spike is losing connection to your Dexcom transmitter then try this:
+
+1) Go to iOS settings -> Bluetooth press the (i) icon next to your Dexcom transmitter and press forget.
+
+2) Soft reset your phone. For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 8/X/Xs/XsMax/Xr, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
+
+3) Open Spike, go to the "three dots" menu and press "No Lock".
+
+4) Keep Spike open without locking your device or navigating to another app. Leave Spike in the foreground.
+
+5) A few minutes afterwards you'll get a new pairing request. Accept it (be fast, it only appears for a few seconds)
+
+The Bluetooth connection should improve afterwards...
