@@ -1,3 +1,13 @@
+## 3.6.2
+
+* ENHANCEMENT: Several improvements to the internal system that checks and notifies of new Spike updates on the Ignition app store, including also notifying the user through a local notification on the lock screen. (Miguel)
+
+* ENHANCEMENT: Several enhancements to the remote alert internal system. (Miguel)
+
+* ENHANCEMENT: Several improvements and safeguards to avoid user data loss in case of a certificate revocation. (Miguel)
+
+* ENHANCEMENT: Improvements to several translations. (Translators)
+
 ## 3.6.1
 
 * FEATURE: Support for iTunes File Sharing and the Files app to export/import Spike's database. (Miguel)
