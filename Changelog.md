@@ -8,6 +8,8 @@
 
 * ENHANCEMENT: Improvements to several translations. (Translators)
 
+* REGRESSION: Disabled iCloud backups/restore & Apple Watch app until the Ignition app store can figure out how to add the proper entitlements. (Miguel)
+
 ## 3.6.1
 
 * FEATURE: Support for iTunes File Sharing and the Files app to export/import Spike's database. (Miguel)
