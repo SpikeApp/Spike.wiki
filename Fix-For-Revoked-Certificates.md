@@ -16,7 +16,7 @@ Go to the "On My iPhone" section.
 
 [[https://spike-app.com/wiki/images/ignition/migration/18.jpg]]
 
-Open the Spike folder.
+Open the Spike folder. DO NOT TRY TO OPEN THE DATABASE! If you open the database and end up deleting all your data just open Spike App Center, go to Settings > Maintenance > iCloud and press "Restore". After the restore process is done you should have recovered most of your data and you can restart this guide.
 
 [[https://spike-app.com/wiki/images/ignition/migration/19.jpg]]
 
