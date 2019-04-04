@@ -119,7 +119,7 @@ Copy your previously backed up Spike database into your newly installed Spike Ig
 
 [[https://spike-app.com/wiki/images/ignition/migration/26.jpg]]
 
-Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan.
+Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan. If that doesn't work, try to turn your Bluetooth off and on. Users that don't have the scan/forget button just restart your phone and all should start working again.
 
 ### iOS 10 or below 
 
@@ -141,4 +141,4 @@ If by any chance iTunes asks you if you want to overwrite your existing database
 
 You're finished! You can now close iTunes and start using Spike.
 
-Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan.
+Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan. If that doesn't work, try to turn your Bluetooth off and on. Users that don't have the scan/forget button just restart your phone and all should start working again.
