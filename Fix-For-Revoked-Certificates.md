@@ -1,0 +1,140 @@
+If you suddenly can't open Spike anymore it means Apple has revoked the Enterprise Certificate associated with the app. Expect this to happen a few of times a year.
+
+The following guide will get you up and running again in less than 5 minutes. 
+
+## Backup Current Data & Settings
+
+Please follow the appropriate steps depending on your iOS version:
+
+### iOS 11 or above 
+
+Open the Files app on your device home screen.
+
+[[https://spike-app.com/wiki/images/ignition/migration/17.jpg]]
+
+Go to the "On My iPhone" section.
+
+[[https://spike-app.com/wiki/images/ignition/migration/18.jpg]]
+
+Open the Spike folder.
+
+[[https://spike-app.com/wiki/images/ignition/migration/19.jpg]]
+
+Press the select button.
+
+[[https://spike-app.com/wiki/images/ignition/migration/20.jpg]]
+
+Select Spike's database and press the "copy" button.
+
+[[https://spike-app.com/wiki/images/ignition/migration/21.jpg]]
+
+Copy Spike's database to your iCloud drive.
+
+[[https://spike-app.com/wiki/images/ignition/migration/22.jpg]]
+
+Go back to the main menu and head over to Locations > iCloud Drive. Make sure you can see your Spike database there. We will restore it later.
+
+[[https://spike-app.com/wiki/images/ignition/migration/23.jpg]]
+
+### iOS 10 or below 
+
+Follow this steps if your iOS device is on iOS 10 or lower.
+
+Connect your iOS device to your computer using a USB cable. Open iTunes and navigate to the "File Sharing" section.
+
+[[https://spike-app.com/wiki/images/ignition/migration/27.jpg]]
+[[https://spike-app.com/wiki/images/ignition/migration/28.jpg]]
+
+Select Spike from the list of apps, select Spike's database and save it anywhere on your hard disk. We will restore it later.
+
+[[https://spike-app.com/wiki/images/ignition/migration/29.jpg]]
+
+## Reinstall Spike
+
+Now that you've backed up all your data, go to your device's home screen and delete (uninstall) Spike completely.
+
+After you've deleted Spike we will reinstall a new version with a new working certificate. Open Safari on your phone, navigate to https://ignition.fun and press the "Use Now (Web)" button. Alternatively, you can press the Ignition Store link on https://spike-app.com home page.
+
+[[https://spike-app.com/wiki/images/ignition/migration/04.jpg]]
+
+Now press the search tab in the lower right region of the screen
+
+[[https://spike-app.com/wiki/images/ignition/migration/33.jpg]]
+
+Search for "Spike".
+
+[[https://spike-app.com/wiki/images/ignition/migration/34.jpg]]
+
+If Spike is still not signed just wait a few minutes (up to 1h) and try again when the "Signed" button is visible.
+
+Choose your desired Spike version (iPhone vs iPad) and then press the "Get" button. Note: Only install Spike if Ignition shows you the "Signed" button. 
+
+[[https://spike-app.com/wiki/images/ignition/migration/08.jpg]]
+
+Wait for a small popup to appear and then press "Install". You can now close Safari. Spike installation will begin after a few seconds on your home screen.
+
+[[https://spike-app.com/wiki/images/ignition/migration/09.jpg]]
+
+After the installation is finished, if you try to open Spike you will be shown an error message notifying you that the developer has not yet been verified. 
+
+[[https://spike-app.com/wiki/images/ignition/migration/m01.jpg]]
+
+To verify Spike please open your device settings and navigate to the "General" section.
+
+[[https://spike-app.com/wiki/images/ignition/migration/10.jpg]]
+
+Scroll down and navigate to the "Profiles & Device Management" section.
+
+[[https://spike-app.com/wiki/images/ignition/migration/11.jpg]]
+
+Under the "Enterprise Apps" section select the newly installed certificate.
+
+[[https://spike-app.com/wiki/images/ignition/migration/12.jpg]]
+
+Your last step is pressing the "Verify" button. Afterwards you may close your settings and open Spike.
+
+[[https://spike-app.com/wiki/images/ignition/migration/m02.jpg]]
+
+## Restore Your Data & Settings
+
+The last step is restoring all your data and settings to the newly installed Spike. Please follow the appropriate steps depending on your iOS version:
+
+### iOS 11 or above 
+
+Make sure Spike Ignition is installed on your phone and it's completely closed from the app switcher (double click the home button or swipe from the bottom on iPhone X or above and if you see Spike on the list of apps swipe up on it to close it).
+
+Open the Files app once again and go to Locations -> iCloud Drive. Now press the "Select" button.
+
+[[https://spike-app.com/wiki/images/ignition/migration/24.jpg]]
+
+Select your previously backed up Spike database and press the "Copy" button.
+
+[[https://spike-app.com/wiki/images/ignition/migration/25.jpg]]
+
+Copy your previously backed up Spike database into your newly installed Spike Ignition (Locations -> On My iPhone -> Spike). If by any chance iOS asks you if you want to overwrite your existing database just press "Yes". You're finished! You can now close the Files app and start using Spike.
+
+[[https://spike-app.com/wiki/images/ignition/migration/26.jpg]]
+
+Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan.
+
+### iOS 10 or below 
+
+Make sure Spike Ignition is installed on your phone and it's completely closed from the app switcher (double click the home button or swipe from the bottom on iPhone X or above and if you see Spike on the list of apps swipe up on it to close it).
+
+Connect your iOS device to your computer using an USB cable, open iTunes and once again head over to the "File Sharing" section.
+
+Select Spike from the list and press the "Add" button.
+
+[[https://spike-app.com/wiki/images/ignition/migration/30.jpg]]
+
+Navigate to the folder where you previously saved your Spike database, select it and add it to your newly installed Spike.
+
+[[https://spike-app.com/wiki/images/ignition/migration/31.jpg]]
+
+If by any chance iTunes asks you if you want to overwrite your existing database, press "Replace".
+
+[[https://spike-app.com/wiki/images/ignition/migration/32.jpg]]
+
+You're finished! You can now close iTunes and start using Spike.
+
+Note: If by any change, after you open Spike your transmitter does not automatically connect please go to Spike's main menu > transmitter, press forget and then press scan.
