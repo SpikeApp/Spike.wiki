@@ -4,7 +4,7 @@ The following guide will get you up and running again in less than 5 minutes.
 
 ## Backup Current Data & Settings
 
-Please follow the appropriate steps depending on your iOS version:
+Please follow the appropriate steps depending on your iOS version. If by any chance you're on iOS 11 or above and you can't find the Spike database then just follow instructions for iOS 10 or below.
 
 ### iOS 11 or above 
 
