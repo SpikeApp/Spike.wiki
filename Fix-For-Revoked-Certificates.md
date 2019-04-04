@@ -171,10 +171,10 @@ The Bluetooth connection should improve afterwards...
 
 If your newly installed Spike is losing connection to your transmitter then try this:
 
-1) Go to Spike main menu > transmitter and press forget.
+1) Go to Spike Main Menu > Transmitter and press "Forget".
 
-2) Go to iOS Settings > General > Reset > Reset Network Settings. Phone will reboot.
+2) Go to iOS Settings > General > Reset and press Reset Network Settings. Phone will reboot.
 
-3) Go to Spike main menu > scan.
+3) Go to Spike Main Menu > Transmitter and press "Scan".
 
 Disclaimer: When resetting the network settings you will need to enter all your wifi passwords again.
