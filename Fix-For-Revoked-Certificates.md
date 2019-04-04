@@ -57,6 +57,10 @@ After you've deleted Spike we will reinstall a new version with a new working ce
 
 [[https://spike-app.com/wiki/images/ignition/migration/04.jpg]]
 
+While navigating the Ignition app store, if you see popups just know that they are not real popups, they are ads. Close all ads that might show up and proceed with this guide.
+
+[[https://spike-app.com/wiki/images/ignition/migration/36.jpg]]
+
 Now press the search tab in the lower right region of the screen
 
 [[https://spike-app.com/wiki/images/ignition/migration/33.jpg]]
