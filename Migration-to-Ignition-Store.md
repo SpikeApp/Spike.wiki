@@ -10,7 +10,9 @@ If by any chance you're not following this guide before the 6th of April 2019, y
 
 ## Backup Current Data & Settings
 
-Please follow the appropriate steps depending on your iOS version. If by any chance you're on iOS 11 or above and you can't find the Spike database then just follow instructions for iOS 10 or below.
+Before doing anything else, on your current Spike go to Settings > Maintenance > iCloud and press the Backup button. This will backup your data to iCloud in case something goes wrong with the rest of this guide.
+
+Now follow the appropriate steps depending on your iOS version. If by any chance you're on iOS 11 or above and you can't find the Spike database then just follow instructions for iOS 10 or below.
 
 ### iOS 11 or above 
 
