@@ -151,7 +151,7 @@ After completing all the steps above do a soft-reset on your device to restart i
 
 For all iPhone models below the 7 (not included) just press and hold the power and home buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 7, press and hold the power and volume down buttons at the same time and keep them pressed until your phone reboots and you see the Apple logo. As soon as the logo appears you can release both buttons. For iPhone 8/X/Xs/XsMax/Xr, briefly press and release the volume up button, then immediately press and release the volume down button, and then press and hold the power button until the phone reboots and you see the Apple logo. As soon as the logo appears you can release the power button.
 
-### Troubleshooting Dexcom
+### Troubleshooting Dexcom/BluCon Nightrider
 
 If your newly installed Spike is losing connection to your Dexcom transmitter then try this:
 
@@ -166,3 +166,15 @@ If your newly installed Spike is losing connection to your Dexcom transmitter th
 5) A few minutes afterwards you'll get a new pairing request. Accept it (be fast, it only appears for a few seconds)
 
 The Bluetooth connection should improve afterwards...
+
+### Troubleshooting MiaoMiao/Others
+
+If your newly installed Spike is losing connection to your transmitter then try this:
+
+1) Go to Spike main menu > transmitter and press forget.
+
+2) Go to iOS Settings > General > Reset > Reset Network Settings. Phone will reboot.
+
+3) Go to Spike main menu > scan.
+
+Disclaimer: When resetting the network settings you will need to enter all your wifi passwords again.
