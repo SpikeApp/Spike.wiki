@@ -8,6 +8,10 @@ Open Safari on your phone, navigate to https://ignition.fun and press the "Use N
 
 [[https://spike-app.com/wiki/images/ignition/migration/04.jpg]]
 
+While navigating the Ignition app store, if you see popups just know that they are not real popups, they are ads. Close all ads that might show up and proceed with this guide.
+
+[[https://spike-app.com/wiki/images/ignition/migration/36.jpg]]
+
 Now press the search tab in the lower right region of the screen
 
 [[https://spike-app.com/wiki/images/ignition/migration/33.jpg]]
