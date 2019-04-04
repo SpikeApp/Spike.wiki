@@ -2,7 +2,7 @@
 
 * [Changelog](https://github.com/SpikeApp/Spike/wiki/Changelog)
 
-**Ignition**
+**Ignition App Store**
 
 * [Migration from App Center to Ignition Store](https://github.com/SpikeApp/Spike/wiki/Migration-to-Ignition-Store)
 * [Installing Spike Using Ignition Store](https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-Ignition-Store)
