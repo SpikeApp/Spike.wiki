@@ -10,7 +10,7 @@ If by any chance you're not following this guide before the 6th of April 2019, y
 
 ## Backup Current Data & Settings
 
-Please follow the appropriate steps depending on your iOS version:
+Please follow the appropriate steps depending on your iOS version. If by any chance you're on iOS 11 or above and you can't find the Spike database then just follow instructions for iOS 10 or below.
 
 ### iOS 11 or above 
 
