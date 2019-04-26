@@ -823,7 +823,7 @@ This is just the first version of treatments and it's more directed at MDI (pen)
 
 * ENHANCEMENT: A LOT of code was changed in order to make Spike more stable when iOS is running low on resources (2 weeks worth of work). This should minimize freezes in Spike but still needs further improvements that will be added in a future release.
 
-* ENHANCEMENT: Spike should now able to run even if iOS suspends it. If suspended, Spike will still get readings from the transmitter, play alarms, update the Today Widget, the Apple Watch complication, etc. The only services that will not run if Spike is completely suspended are: Uploads to Nightscout/DexcomShare/IFTTT (this can be fixed in a future update) and the internal HTTP server will be unresponsive (not fixable). Spike is not supposed to run while in suspended mode so this should not affect most users but in case your iOS runs out of memory/resources Spike will now continue to run and no readings will be lost.
+* ENHANCEMENT: Spike should now able to run even if iOS suspends it. If suspended, Spike will still get readings from the transmitter, play alarms, update the Today Widget, the Apple Watch complication, etc. The only services that will not run if Spike is completely suspended are: Uploads to Nightscout/DexcomShare/IFTTT and the internal HTTP server will be unresponsive (not fixable). Spike is not supposed to run while in suspended mode so this should not affect most users but in case your iOS runs out of memory/resources Spike will now continue to run and no readings will be lost.
 
 * ENHANCEMENT: Global exception handling. If an error occurs anywhere in Spike's code, Spike will try to recover and will notify developers of the issue so a fix can be included in subsequent updates.
 
