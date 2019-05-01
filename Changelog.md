@@ -1,3 +1,35 @@
+## 3.6.3
+
+* FEATURE: New offline Loop integration that supports both the Medtronic and Omnipod branches. Find instructions in Settings > Integration. (Cal Young)
+
+* FEATURE: Spike can now work with custom/dynamic entitlements by analyzing them programmatically and performing real time adaptations. (Miguel)
+
+* FEATURE: Spike will enable/disable features on the fly based on the entitlements available after re-signing. (Miguel)
+
+* FEATURE: User can now check the certificate's expiration date by pressing the +info pill on the main screen. (Miguel)
+
+* FEATURE: Spike will automatically notify the user (sound + lock screen notification) when it's time to re-sign the app in order to avoid any down time. (Miguel)
+
+* FEATURE: Completely rewritten from scratch ipa re-signer for Mac users that want to re-sign Spike with Xcode. (Miguel)
+
+* FEATURE: 2 new shortcuts for the Shortcuts app that will allow jailbroken users to update Spike with a single press of a button or by invoking Siri. (Miguel)
+
+* FEATURE: Support for spoofing Spike's ipa file in order to share it publicly without risking Apple revokes. (Miguel)
+
+* ENHANCEMENT: A TON of code changes where done under the hood to allow Spike to be re-sign with different Apple accounts (free and paid). (Miguel)
+
+* ENHANCEMENT: Small tweaks to the database backup/restore popup. (Miguel)
+
+* ENHANCEMENT: Updated several third party libraries to their latest versions. (Miguel)
+
+* ENHANCEMENT: Completely re-written update service for the new distribution method. (Miguel)
+
+* ENHANCEMENT: Improvements to several translations. (Translators)
+
+* FIX: The word "hour" was incorrectly displayed in the Alarm Snoozer in some languages. (Sascha)
+
+* FIX: Several small overall bug fixes to improve performance, stability and user experience. (Miguel)
+
 ## 3.6.2
 
 * ENHANCEMENT: Several improvements to the internal system that checks and notifies of new Spike updates on the Ignition app store, including also notifying the user through a local notification on the lock screen. (Miguel)
