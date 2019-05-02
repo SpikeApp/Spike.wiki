@@ -4,7 +4,7 @@
 
 * FEATURE: Non-fixed calibration slopes for Libre users. This should make the calibration algorithm behave better in wider glucose ranges. If Spike is reporting inaccurate readings you can activate this new calibration option in Main Menu > Sensor > Advanced. Available only for Libre users. (Johan & Miguel)
 
-* FEATURE: After installing Spike for the first time on a device, it will automatically look for existing iCloud database backups and if it finds any it will prompt the user if he/she wants to restore the iCloud data into Spike. (Miguel)
+* FEATURE: After installing Spike for the first time on a device, it will automatically look for existing iCloud database backups and if it finds any it will prompt the user if he/she wants to restore the existing iCloud data into Spike. (Miguel)
 
 * FEATURE: Spike can now work with custom/dynamic entitlements by analyzing them programmatically and performing real time adaptations. (Miguel)
 
