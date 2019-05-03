@@ -2,11 +2,9 @@
 
 * [Changelog](https://github.com/SpikeApp/Spike/wiki/Changelog)
 
-**Ignition App Store**
+**Data**
 
-* [Migration from App Center to Ignition Store](https://github.com/SpikeApp/Spike/wiki/Migration-to-Ignition-Store)
-* [Installing Spike Using Ignition Store](https://github.com/SpikeApp/Spike/wiki/Installing-Spike-Using-Ignition-Store)
-* [Fix For Revoked Certificates](https://github.com/SpikeApp/Spike/wiki/Fix-For-Revoked-Certificates)
+* [Backup/Restore Data From Previous Spike Versions](https://github.com/SpikeApp/Spike/wiki/Migration-to-Ignition-Store)
 * [Backup Database Using iMazing](https://github.com/SpikeApp/Spike/wiki/Backup-Database-Using-iMazing)
 
 **Integration**
