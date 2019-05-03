@@ -4,7 +4,7 @@
 
 **Data**
 
-* [Backup/Restore Data From Previous Spike Versions](https://github.com/SpikeApp/Spike/wiki/Migration-to-Ignition-Store)
+* [Backup/Restore Data & Settings From Previous Spike Versions](https://github.com/SpikeApp/Spike/wiki/Migration-From-Previous-Versions)
 * [Backup Database Using iMazing](https://github.com/SpikeApp/Spike/wiki/Backup-Database-Using-iMazing)
 
 **Integration**
