@@ -56,6 +56,10 @@ Just to make sure, please open your e-mail on your phone and confirm that you've
 
 Note: If you can't open your old Spike because it has expired or is revoked, please follow this [guide](https://github.com/SpikeApp/Spike/wiki/Backup-Database-Using-iMazing) to backup your database and then return here for the restore steps
 
+## Install Spike
+
+Now that the database has been backed up you can install Spike by following any of the available methods [here](https://spike-app.com/#installation).
+
 ## Restore Your Data & Settings
 
 The last thing to do is restore all your data and settings to the newly installed Spike. Please follow the appropriate steps depending on your iOS version:
