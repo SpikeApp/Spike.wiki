@@ -20,7 +20,7 @@ The potential of the IFTTT system is exciting, and users can create their own re
 After you have added your Maker key(s) to Spike, you can create a recipe. As noted above, each user may find different ways to take advantage of IFTTT integration. To understand the process of creating a recipe, we will demonstrate setting IFTTT up to send a notification to your cellphone (iOS in this example) to demonstrate the process.
 
 * Log in to IFTTT.
-* Choose to “Create a Recipe” by going to [My Recipes / Create a Recipe](https://ifttt.com/myrecipes/personal/new).
+* Choose to “Create a Recipe” by going to [My Recipes / Create a Recipe](https://ifttt.com/create).
 * First you have to identify the THIS part of the “if this, then that” statement. Click the large blue THIS to start the process.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/05.jpg]]
