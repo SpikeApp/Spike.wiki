@@ -10,7 +10,6 @@ The potential of the IFTTT system is exciting, and users can create their own re
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/01.jpg]]
 [[https://spike-app.com/wiki/images/integration/IFTTT/02.jpg]]
-[[https://spike-app.com/wiki/images/integration/IFTTT/03.jpg]]
 
 * After you get your Maker key you will need to insert it in Spike by navigating to settings -> integration -> IFTTT. Have in mind that Spike can trigger events in several IFTTT accounts at a time. This can be useful if you want to trigger events on caregivers accounts. If you want Spike to trigger several IFTTT accounts at the same time, just insert as many Maker keys as you wish separated by commas (,). Don't forget to also enable IFTTT at the top screen.
 
