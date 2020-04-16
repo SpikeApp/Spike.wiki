@@ -6,7 +6,7 @@ The potential of the IFTTT system is exciting, and users can create their own re
 
 * To get started using IFTTT and Spike, you need to first create an account on the [IFTTT site](https://ifttt.com/join). (The account is free.)
 
-* After you have an account, you need to find your Maker key. This is shown on the [Maker Channel](https://ifttt.com/maker_webhooks) page when you are logged in. If this is the first time you use the Maker Channel, you will need to click the "Connect" button then click the "Settings" button on the top right corner and copy your unique key.
+* After you have an account, you need to find your Maker key. This is shown on the [Maker Channel](https://ifttt.com/maker_webhooks) page when you are logged in, under "Documentation". If this is the first time you use the Maker Channel, you will need to click the "Connect" button and then click the "Documentation" button on the top right corner and copy your unique key.
 
 [[https://spike-app.com/wiki/images/integration/IFTTT/01.jpg]]
 [[https://spike-app.com/wiki/images/integration/IFTTT/02.jpg]]
