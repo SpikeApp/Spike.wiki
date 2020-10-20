@@ -1,4 +1,4 @@
-**Remark: The described method is no longer valid and will be updated in the future.**
+**Remark: The described method is no longer valid for newer XCode versions and will be updated in the future.**
 
 ## Install Spike Using Xcode
 
