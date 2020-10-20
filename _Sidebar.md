@@ -2,6 +2,9 @@
 
 * [Changelog](https://github.com/SpikeApp/Spike/wiki/Changelog)
 
+**Installation**
+* [Install Spike Using Xcode](https://github.com/SpikeApp/Spike/wiki/Install-Spike-Using-Xcode)
+
 **Data**
 
 * [Backup/Restore Data & Settings From Previous Spike Versions](https://github.com/SpikeApp/Spike/wiki/Migration-From-Previous-Versions)
